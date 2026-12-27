@@ -1,0 +1,231 @@
+{
+  "dataset": "ETH3D two-view training split",
+  "model": "pretrained LAS2-S",
+  "precision": "mixed FP16 autocast",
+  "max_disparity": 192,
+  "aggregation": "unweighted mean of per-scene metrics",
+  "validity": "mask0nocc == 255 and finite ground truth",
+  "scenes": [
+    {
+      "scene": "delivery_area_1l",
+      "height": 489,
+      "width": 942,
+      "valid_pixels": 330771,
+      "epe_px": 0.18429440259933472,
+      "bad1_percent": 1.376178685555868
+    },
+    {
+      "scene": "delivery_area_1s",
+      "height": 435,
+      "width": 711,
+      "valid_pixels": 203005,
+      "epe_px": 0.14781111478805542,
+      "bad1_percent": 0.47831334203591047
+    },
+    {
+      "scene": "delivery_area_2l",
+      "height": 489,
+      "width": 942,
+      "valid_pixels": 361026,
+      "epe_px": 0.18614022433757782,
+      "bad1_percent": 0.4598006791754611
+    },
+    {
+      "scene": "delivery_area_2s",
+      "height": 435,
+      "width": 711,
+      "valid_pixels": 223748,
+      "epe_px": 0.16017651557922363,
+      "bad1_percent": 0.61721222089136
+    },
+    {
+      "scene": "delivery_area_3l",
+      "height": 489,
+      "width": 942,
+      "valid_pixels": 399215,
+      "epe_px": 0.15649007260799408,
+      "bad1_percent": 0.11322219856468319
+    },
+    {
+      "scene": "delivery_area_3s",
+      "height": 435,
+      "width": 711,
+      "valid_pixels": 263101,
+      "epe_px": 0.14687441289424896,
+      "bad1_percent": 0.3314316555239243
+    },
+    {
+      "scene": "electro_1l",
+      "height": 489,
+      "width": 927,
+      "valid_pixels": 369772,
+      "epe_px": 0.283540278673172,
+      "bad1_percent": 1.8251787588027215
+    },
+    {
+      "scene": "electro_1s",
+      "height": 435,
+      "width": 717,
+      "valid_pixels": 224717,
+      "epe_px": 0.2595115900039673,
+      "bad1_percent": 2.0492441604329
+    },
+    {
+      "scene": "electro_2l",
+      "height": 489,
+      "width": 927,
+      "valid_pixels": 204227,
+      "epe_px": 0.33851873874664307,
+      "bad1_percent": 2.423283894881676
+    },
+    {
+      "scene": "electro_2s",
+      "height": 435,
+      "width": 717,
+      "valid_pixels": 95712,
+      "epe_px": 0.2809511423110962,
+      "bad1_percent": 3.0132062855232364
+    },
+    {
+      "scene": "electro_3l",
+      "height": 489,
+      "width": 927,
+      "valid_pixels": 266377,
+      "epe_px": 0.34277498722076416,
+      "bad1_percent": 1.9509942675230971
+    },
+    {
+      "scene": "electro_3s",
+      "height": 435,
+      "width": 717,
+      "valid_pixels": 208437,
+      "epe_px": 0.34617921710014343,
+      "bad1_percent": 3.2302326362402067
+    },
+    {
+      "scene": "facade_1s",
+      "height": 425,
+      "width": 707,
+      "valid_pixels": 196669,
+      "epe_px": 0.1564406305551529,
+      "bad1_percent": 0.2750814820841109
+    },
+    {
+      "scene": "forest_1s",
+      "height": 441,
+      "width": 715,
+      "valid_pixels": 122711,
+      "epe_px": 0.41773512959480286,
+      "bad1_percent": 5.007701021098352
+    },
+    {
+      "scene": "forest_2s",
+      "height": 440,
+      "width": 715,
+      "valid_pixels": 119039,
+      "epe_px": 0.4555331766605377,
+      "bad1_percent": 6.2391317131360315
+    },
+    {
+      "scene": "playground_1l",
+      "height": 490,
+      "width": 941,
+      "valid_pixels": 216801,
+      "epe_px": 0.3489511013031006,
+      "bad1_percent": 2.648050516372157
+    },
+    {
+      "scene": "playground_1s",
+      "height": 436,
+      "width": 712,
+      "valid_pixels": 98495,
+      "epe_px": 0.2644132375717163,
+      "bad1_percent": 1.832580334027108
+    },
+    {
+      "scene": "playground_2l",
+      "height": 490,
+      "width": 941,
+      "valid_pixels": 230422,
+      "epe_px": 0.5705482959747314,
+      "bad1_percent": 9.84281014833653
+    },
+    {
+      "scene": "playground_2s",
+      "height": 436,
+      "width": 712,
+      "valid_pixels": 125915,
+      "epe_px": 0.2701474726200104,
+      "bad1_percent": 2.417503871659453
+    },
+    {
+      "scene": "playground_3l",
+      "height": 490,
+      "width": 941,
+      "valid_pixels": 171079,
+      "epe_px": 0.5605117082595825,
+      "bad1_percent": 7.208950251053607
+    },
+    {
+      "scene": "playground_3s",
+      "height": 436,
+      "width": 712,
+      "valid_pixels": 87366,
+      "epe_px": 0.7422659993171692,
+      "bad1_percent": 7.492617265297713
+    },
+    {
+      "scene": "terrace_1s",
+      "height": 434,
+      "width": 713,
+      "valid_pixels": 132547,
+      "epe_px": 0.17449088394641876,
+      "bad1_percent": 0.28744520811485735
+    },
+    {
+      "scene": "terrace_2s",
+      "height": 434,
+      "width": 713,
+      "valid_pixels": 160672,
+      "epe_px": 0.17772841453552246,
+      "bad1_percent": 0.8918791077474607
+    },
+    {
+      "scene": "terrains_1l",
+      "height": 491,
+      "width": 940,
+      "valid_pixels": 392592,
+      "epe_px": 0.32101401686668396,
+      "bad1_percent": 3.7970717691649343
+    },
+    {
+      "scene": "terrains_1s",
+      "height": 438,
+      "width": 713,
+      "valid_pixels": 255350,
+      "epe_px": 0.3155013918876648,
+      "bad1_percent": 6.908165263364011
+    },
+    {
+      "scene": "terrains_2l",
+      "height": 491,
+      "width": 940,
+      "valid_pixels": 262738,
+      "epe_px": 0.6207605600357056,
+      "bad1_percent": 7.0161149129551115
+    },
+    {
+      "scene": "terrains_2s",
+      "height": 438,
+      "width": 713,
+      "valid_pixels": 191603,
+      "epe_px": 0.4693937599658966,
+      "bad1_percent": 10.48104674770228
+    }
+  ],
+  "summary": {
+    "scene_count": 27,
+    "mean_scene_epe_px": 0.32217401762803394,
+    "mean_scene_bad1_percent": 3.3412758665653617
+  }
+}

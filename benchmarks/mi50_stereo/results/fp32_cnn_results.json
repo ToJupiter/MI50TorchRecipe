@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+    "torch": "2.10.0+rocm7.0",
+    "hip": "7.0.51831",
+    "kernel": "6.8.0-146-generic",
+    "hsa_sdma": "0",
+    "hsa_interrupt": "0",
+    "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+  },
+  "tests": {
+    "tiny_untrained_stereo_cnn_fp32": {
+      "status": "pass",
+      "input_shape": [
+        1,
+        6,
+        384,
+        768
+      ],
+      "output_shape": [
+        1,
+        1,
+        96,
+        192
+      ],
+      "dtype": "torch.float32",
+      "parameters": 75937,
+      "peak_allocated_bytes_process": 26332160,
+      "fps": 1604.9998961921278,
+      "median_ms": 0.6230529997992562,
+      "mean_ms": 0.6234394667444576,
+      "min_ms": 0.5980500000077882,
+      "p90_ms": 0.6571350004378473,
+      "iterations": 15,
+      "warmup": 5
+    }
+  },
+  "devices": [
+    {
+      "index": 0,
+      "name": "AMD Radeon (TM) Pro VII",
+      "arch": "gfx906:sramecc+:xnack-",
+      "memory_bytes": 17163091968,
+      "compute_units": 60
+    },
+    {
+      "index": 1,
+      "name": "AMD Radeon Graphics",
+      "arch": "gfx90c:xnack-",
+      "memory_bytes": 24091697152,
+      "compute_units": 7
+    }
+  ],
+  "selected_device": 0
+}

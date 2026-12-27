@@ -1,0 +1,65 @@
+{
+  "model": "LAS2-S pretrained",
+  "torch": "2.10.0+rocm7.0",
+  "hip": "7.0.51831",
+  "device": "AMD Radeon (TM) Pro VII",
+  "arch": "gfx906:sramecc+:xnack-",
+  "parameters": 6040420,
+  "checkpoint_sha256": "dda5ad5495710466f7e5c5a2dff395223893ef68a17d57d88e7ea7dfbb9d08e1",
+  "source_stereo_pair_size": [
+    1242,
+    4416
+  ],
+  "input_size_per_view": [
+    384,
+    1248
+  ],
+  "max_disp_px_at_input_resolution": 192,
+  "batch_size": 1,
+  "scope": "GPU model forward only; no image decode, resize, transfers, visualization, or file I/O",
+  "results": {
+    "fp32": {
+      "median_ms": 24.720449999904304,
+      "mean_ms": 25.325917799909803,
+      "min_ms": 24.270392999824253,
+      "p90_ms": 28.000543999951333,
+      "fps_from_median": 40.4523380441647,
+      "warmup": 3,
+      "iterations": 10,
+      "output_shape": [
+        1,
+        1,
+        384,
+        1248
+      ],
+      "disparity_min": 0.09768033772706985,
+      "disparity_max": 38.520450592041016,
+      "disparity_mean": 18.92529296875,
+      "peak_allocated_bytes_process": 541711872
+    },
+    "amp_fp16": {
+      "median_ms": 24.8874059998343,
+      "mean_ms": 25.05845419996149,
+      "min_ms": 23.69189799992455,
+      "p90_ms": 26.836641000045347,
+      "fps_from_median": 40.18096542510931,
+      "warmup": 3,
+      "iterations": 10,
+      "output_shape": [
+        1,
+        1,
+        384,
+        1248
+      ],
+      "disparity_min": 0.0972442477941513,
+      "disparity_max": 38.5225944519043,
+      "disparity_mean": 18.92537498474121,
+      "peak_allocated_bytes_process": 306685440
+    }
+  },
+  "amp_vs_fp32": {
+    "mean_abs_difference_px": 0.009073290042579174,
+    "p99_abs_difference_px": 0.06822878122329712,
+    "max_abs_difference_px": 0.24668121337890625
+  }
+}
