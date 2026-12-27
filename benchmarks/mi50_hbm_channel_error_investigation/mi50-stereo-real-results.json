@@ -1,0 +1,2014 @@
+{
+  "method": {
+    "model": "LAS2-S released checkpoint",
+    "checkpoint_sha256": "dda5ad5495710466f7e5c5a2dff395223893ef68a17d57d88e7ea7dfbb9d08e1",
+    "batch_size": 1,
+    "max_disp": 192,
+    "thermal_stop_c": 85,
+    "telemetry_interval_s": 0.5,
+    "timing": "synchronized single model forward, inputs already on device; excludes I/O and preprocessing",
+    "accuracy": "ETH3D training split, native dimensions, replicate padding to multiple of 32, nonoccluded finite GT, macro mean over scenes",
+    "conv": "actual Conv2d module and activation captured from pretrained FP32 baseline at 384x1248, synchronized single convolution; input layout conversions excluded"
+  },
+  "configs": [
+    {
+      "name": "fp32_nchw",
+      "amp": false,
+      "channels_last_model_and_input": false,
+      "fused_sequential_conv_bn_pairs": 0,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 266,
+          "seconds": 5.004964538000422,
+          "median_ms": 18.43953900061024,
+          "mean_ms": 18.810092248112003,
+          "p95_ms": 20.924627999193035,
+          "fps": 53.14722971169582,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 92.9,
+              "min": 74.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1685.0,
+              "min": 1673.0,
+              "max": 1697.0
+            },
+            "watts": {
+              "mean": 138.4,
+              "min": 104.0,
+              "max": 186.0
+            },
+            "junction_c": {
+              "mean": 56.8,
+              "min": 48.0,
+              "max": 60.0
+            },
+            "memory_c": {
+              "mean": 42.1,
+              "min": 38.0,
+              "max": 44.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 199,
+          "seconds": 5.009031813000547,
+          "median_ms": 24.694375999388285,
+          "mean_ms": 25.16523697485167,
+          "p95_ms": 27.52364200023294,
+          "fps": 39.72823639959946,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 97.9,
+              "min": 92.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1686.5,
+              "min": 1669.0,
+              "max": 1697.0
+            },
+            "watts": {
+              "mean": 166.0,
+              "min": 121.0,
+              "max": 191.0
+            },
+            "junction_c": {
+              "mean": 63.2,
+              "min": 60.0,
+              "max": 65.0
+            },
+            "memory_c": {
+              "mean": 47.4,
+              "min": 44.0,
+              "max": 50.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 198,
+          "seconds": 5.023839405999752,
+          "median_ms": 25.05723550075345,
+          "mean_ms": 25.36756051516693,
+          "p95_ms": 27.44318399891199,
+          "fps": 39.412087847302054,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 94.1,
+              "min": 83.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1670.6,
+              "min": 1620.0,
+              "max": 1696.0
+            },
+            "watts": {
+              "mean": 184.1,
+              "min": 154.0,
+              "max": 202.0
+            },
+            "junction_c": {
+              "mean": 65.6,
+              "min": 62.0,
+              "max": 67.0
+            },
+            "memory_c": {
+              "mean": 48.9,
+              "min": 48.0,
+              "max": 50.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.1844964176416397,
+          "bad1_percent": 1.4432946056335048
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.1469675898551941,
+          "bad1_percent": 0.4743725524001872
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.18592604994773865,
+          "bad1_percent": 0.4575847722878685
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16006095707416534,
+          "bad1_percent": 0.6194468777374547
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15635532140731812,
+          "bad1_percent": 0.11647858923136657
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14674396812915802,
+          "bad1_percent": 0.3337121485665201
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.28345128893852234,
+          "bad1_percent": 1.8149021559231093
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.2597968578338623,
+          "bad1_percent": 2.119554817837547
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.33910271525382996,
+          "bad1_percent": 2.4448285486248147
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.28152063488960266,
+          "bad1_percent": 3.0424607154797725
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.3431541323661804,
+          "bad1_percent": 1.95925323883068
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.3448568284511566,
+          "bad1_percent": 3.238388577843665
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.15567372739315033,
+          "bad1_percent": 0.2750814820841109
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.41719740629196167,
+          "bad1_percent": 5.0117756354361065
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.4550754427909851,
+          "bad1_percent": 6.22905098329119
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.3483078181743622,
+          "bad1_percent": 2.6351354467922192
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.26430368423461914,
+          "bad1_percent": 1.8508553733692066
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5710079073905945,
+          "bad1_percent": 9.84324413467464
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.2700502872467041,
+          "bad1_percent": 2.4167096851050314
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5601745247840881,
+          "bad1_percent": 7.201935947720059
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7425611615180969,
+          "bad1_percent": 7.493761875329076
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.1737068146467209,
+          "bad1_percent": 0.2904630055753808
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.1773242950439453,
+          "bad1_percent": 0.891256721768572
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.32069170475006104,
+          "bad1_percent": 3.8031849859396014
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.3154146373271942,
+          "bad1_percent": 6.915997650283924
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.6222646832466125,
+          "bad1_percent": 7.0576011083284484
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.46838754415512085,
+          "bad1_percent": 10.299421199041769
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.3220212741030587,
+        "mean_scene_bad1_percent": 3.343694549449475
+      }
+    },
+    {
+      "name": "amp_nchw",
+      "amp": true,
+      "channels_last_model_and_input": false,
+      "fused_sequential_conv_bn_pairs": 0,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 260,
+          "seconds": 5.018033688998912,
+          "median_ms": 18.837947500287555,
+          "mean_ms": 19.2949147960742,
+          "p95_ms": 21.87509599934856,
+          "fps": 51.81312364841247,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 94.1,
+              "min": 84.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1685.5,
+              "min": 1680.0,
+              "max": 1696.0
+            },
+            "watts": {
+              "mean": 127.3,
+              "min": 92.0,
+              "max": 167.0
+            },
+            "junction_c": {
+              "mean": 59.8,
+              "min": 56.0,
+              "max": 62.0
+            },
+            "memory_c": {
+              "mean": 46.6,
+              "min": 45.0,
+              "max": 48.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 209,
+          "seconds": 5.01040417600052,
+          "median_ms": 23.69850899958692,
+          "mean_ms": 23.967889684220275,
+          "p95_ms": 26.000683999882312,
+          "fps": 41.71320170159029,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 91.8,
+              "min": 69.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1682.8,
+              "min": 1672.0,
+              "max": 1696.0
+            },
+            "watts": {
+              "mean": 151.8,
+              "min": 97.0,
+              "max": 176.0
+            },
+            "junction_c": {
+              "mean": 64.7,
+              "min": 60.0,
+              "max": 66.0
+            },
+            "memory_c": {
+              "mean": 48.6,
+              "min": 47.0,
+              "max": 50.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 204,
+          "seconds": 5.0113385200002085,
+          "median_ms": 24.1393815003903,
+          "mean_ms": 24.55966306868005,
+          "p95_ms": 27.02364800097712,
+          "fps": 40.707687015322904,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 94.3,
+              "min": 82.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1685.1,
+              "min": 1676.0,
+              "max": 1697.0
+            },
+            "watts": {
+              "mean": 154.3,
+              "min": 125.0,
+              "max": 170.0
+            },
+            "junction_c": {
+              "mean": 65.4,
+              "min": 58.0,
+              "max": 68.0
+            },
+            "memory_c": {
+              "mean": 50.0,
+              "min": 48.0,
+              "max": 51.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.18429440259933472,
+          "bad1_percent": 1.376178685555868
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.14781111478805542,
+          "bad1_percent": 0.47831334203591047
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.18614022433757782,
+          "bad1_percent": 0.4598006791754611
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16017651557922363,
+          "bad1_percent": 0.61721222089136
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15649007260799408,
+          "bad1_percent": 0.11322219856468319
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14687441289424896,
+          "bad1_percent": 0.3314316555239243
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.283540278673172,
+          "bad1_percent": 1.8251787588027215
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.2595115900039673,
+          "bad1_percent": 2.0492441604329
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.33851873874664307,
+          "bad1_percent": 2.423283894881676
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.2809511423110962,
+          "bad1_percent": 3.0132062855232364
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.34277498722076416,
+          "bad1_percent": 1.9509942675230971
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.34617921710014343,
+          "bad1_percent": 3.2302326362402067
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.1564406305551529,
+          "bad1_percent": 0.2750814820841109
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.41773512959480286,
+          "bad1_percent": 5.007701021098352
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.4555331766605377,
+          "bad1_percent": 6.2391317131360315
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.3489511013031006,
+          "bad1_percent": 2.648050516372157
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.2644132375717163,
+          "bad1_percent": 1.832580334027108
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5705482959747314,
+          "bad1_percent": 9.84281014833653
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.2701474726200104,
+          "bad1_percent": 2.417503871659453
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5605117082595825,
+          "bad1_percent": 7.208950251053607
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7422659993171692,
+          "bad1_percent": 7.492617265297713
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.17449088394641876,
+          "bad1_percent": 0.28744520811485735
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.17772841453552246,
+          "bad1_percent": 0.8918791077474607
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.32101401686668396,
+          "bad1_percent": 3.7970717691649343
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.3155013918876648,
+          "bad1_percent": 6.908165263364011
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.6207605600357056,
+          "bad1_percent": 7.0161149129551115
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.4693937599658966,
+          "bad1_percent": 10.48104674770228
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.32217401762803394,
+        "mean_scene_bad1_percent": 3.3412758665653617
+      }
+    },
+    {
+      "name": "fused_fp32_nchw",
+      "amp": false,
+      "channels_last_model_and_input": false,
+      "fused_sequential_conv_bn_pairs": 30,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 270,
+          "seconds": 5.002224314999694,
+          "median_ms": 18.196350500147673,
+          "mean_ms": 18.521359029667412,
+          "p95_ms": 20.830409999689437,
+          "fps": 53.97598808001806,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 92.0,
+              "min": 78.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1680.1,
+              "min": 1672.0,
+              "max": 1693.0
+            },
+            "watts": {
+              "mean": 146.6,
+              "min": 102.0,
+              "max": 183.0
+            },
+            "junction_c": {
+              "mean": 65.9,
+              "min": 62.0,
+              "max": 67.0
+            },
+            "memory_c": {
+              "mean": 49.9,
+              "min": 48.0,
+              "max": 51.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 204,
+          "seconds": 5.014252860999477,
+          "median_ms": 24.224342500019702,
+          "mean_ms": 24.573848132417076,
+          "p95_ms": 26.459540000359993,
+          "fps": 40.68402724296143,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 93.9,
+              "min": 77.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1663.4,
+              "min": 1646.0,
+              "max": 1679.0
+            },
+            "watts": {
+              "mean": 177.1,
+              "min": 139.0,
+              "max": 202.0
+            },
+            "junction_c": {
+              "mean": 68.7,
+              "min": 62.0,
+              "max": 70.0
+            },
+            "memory_c": {
+              "mean": 52.2,
+              "min": 49.0,
+              "max": 54.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 201,
+          "seconds": 5.012048406000758,
+          "median_ms": 24.635218000184977,
+          "mean_ms": 24.929346283481472,
+          "p95_ms": 27.304548000756768,
+          "fps": 40.10336367848112,
+          "telemetry": {
+            "samples": 11,
+            "busy": {
+              "mean": 97.18,
+              "min": 87.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1660.91,
+              "min": 1617.0,
+              "max": 1697.0
+            },
+            "watts": {
+              "mean": 173.73,
+              "min": 136.0,
+              "max": 212.0
+            },
+            "junction_c": {
+              "mean": 69.73,
+              "min": 59.0,
+              "max": 72.0
+            },
+            "memory_c": {
+              "mean": 53.36,
+              "min": 49.0,
+              "max": 55.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.18449635803699493,
+          "bad1_percent": 1.4432946056335048
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.14696750044822693,
+          "bad1_percent": 0.4743725524001872
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.18592604994773865,
+          "bad1_percent": 0.4575847722878685
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16006100177764893,
+          "bad1_percent": 0.6194468777374547
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15635532140731812,
+          "bad1_percent": 0.11647858923136657
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14674392342567444,
+          "bad1_percent": 0.3337121485665201
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.28345122933387756,
+          "bad1_percent": 1.8149021559231093
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.2597969174385071,
+          "bad1_percent": 2.119554817837547
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.33910268545150757,
+          "bad1_percent": 2.4448285486248147
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.28152042627334595,
+          "bad1_percent": 3.0424607154797725
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.34315404295921326,
+          "bad1_percent": 1.95925323883068
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.34485697746276855,
+          "bad1_percent": 3.238388577843665
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.1556737869977951,
+          "bad1_percent": 0.2750814820841109
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.41719746589660645,
+          "bad1_percent": 5.0117756354361065
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.4550754725933075,
+          "bad1_percent": 6.22905098329119
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.34830784797668457,
+          "bad1_percent": 2.6351354467922192
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.2643037438392639,
+          "bad1_percent": 1.8508553733692066
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5710076689720154,
+          "bad1_percent": 9.84324413467464
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.2700502276420593,
+          "bad1_percent": 2.4167096851050314
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5601745247840881,
+          "bad1_percent": 7.201935947720059
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7425612211227417,
+          "bad1_percent": 7.493761875329076
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.17370682954788208,
+          "bad1_percent": 0.2904630055753808
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.17732436954975128,
+          "bad1_percent": 0.891256721768572
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.3206915557384491,
+          "bad1_percent": 3.8031849859396014
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.3154144287109375,
+          "bad1_percent": 6.915997650283924
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.6222642660140991,
+          "bad1_percent": 7.0576011083284484
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.46838727593421936,
+          "bad1_percent": 10.299421199041769
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.32202122664010085,
+        "mean_scene_bad1_percent": 3.343694549449475
+      }
+    },
+    {
+      "name": "fused_amp_nchw",
+      "amp": true,
+      "channels_last_model_and_input": false,
+      "fused_sequential_conv_bn_pairs": 30,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 263,
+          "seconds": 5.00232491099996,
+          "median_ms": 18.609601000207476,
+          "mean_ms": 19.01483874146353,
+          "p95_ms": 21.14176199938811,
+          "fps": 52.57555330355912,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 89.3,
+              "min": 77.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1684.3,
+              "min": 1676.0,
+              "max": 1697.0
+            },
+            "watts": {
+              "mean": 123.2,
+              "min": 101.0,
+              "max": 164.0
+            },
+            "junction_c": {
+              "mean": 64.8,
+              "min": 62.0,
+              "max": 67.0
+            },
+            "memory_c": {
+              "mean": 50.9,
+              "min": 50.0,
+              "max": 52.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 212,
+          "seconds": 5.016541025001061,
+          "median_ms": 23.376120500870456,
+          "mean_ms": 23.657079160355625,
+          "p95_ms": 25.65007900011551,
+          "fps": 42.26019461287176,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 93.7,
+              "min": 81.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1682.9,
+              "min": 1672.0,
+              "max": 1698.0
+            },
+            "watts": {
+              "mean": 142.5,
+              "min": 89.0,
+              "max": 175.0
+            },
+            "junction_c": {
+              "mean": 68.1,
+              "min": 65.0,
+              "max": 70.0
+            },
+            "memory_c": {
+              "mean": 52.4,
+              "min": 51.0,
+              "max": 54.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 208,
+          "seconds": 5.007215356001325,
+          "median_ms": 23.769640000864456,
+          "mean_ms": 24.067102778898377,
+          "p95_ms": 26.020936000350048,
+          "fps": 41.54005474334245,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 89.7,
+              "min": 76.0,
+              "max": 99.0
+            },
+            "mhz": {
+              "mean": 1679.9,
+              "min": 1670.0,
+              "max": 1698.0
+            },
+            "watts": {
+              "mean": 144.1,
+              "min": 110.0,
+              "max": 178.0
+            },
+            "junction_c": {
+              "mean": 68.8,
+              "min": 64.0,
+              "max": 71.0
+            },
+            "memory_c": {
+              "mean": 51.8,
+              "min": 50.0,
+              "max": 53.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.18415221571922302,
+          "bad1_percent": 1.3649926988762617
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.14747454226016998,
+          "bad1_percent": 0.48077633555823746
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.186101496219635,
+          "bad1_percent": 0.4606316442583083
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16024161875247955,
+          "bad1_percent": 0.6154244954144842
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15650808811187744,
+          "bad1_percent": 0.11397367333391781
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14653542637825012,
+          "bad1_percent": 0.3299113268288604
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.2834888696670532,
+          "bad1_percent": 1.8159839035946475
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.26013705134391785,
+          "bad1_percent": 2.067489331025245
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.3388323187828064,
+          "bad1_percent": 2.4281804070960256
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.28153589367866516,
+          "bad1_percent": 3.029923102641257
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.3431450128555298,
+          "bad1_percent": 1.952120490883222
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.3460877239704132,
+          "bad1_percent": 3.22255645590754
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.15597820281982422,
+          "bad1_percent": 0.27457301354051733
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.41747915744781494,
+          "bad1_percent": 5.010145789701005
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.4555954933166504,
+          "bad1_percent": 6.240811834776838
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.3487752377986908,
+          "bad1_percent": 2.641592981582188
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.2641073167324066,
+          "bad1_percent": 1.8234428143560588
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5708100199699402,
+          "bad1_percent": 9.836300353264878
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.27038708329200745,
+          "bad1_percent": 2.410356192669658
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5604416131973267,
+          "bad1_percent": 7.213626453275972
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7424774765968323,
+          "bad1_percent": 7.4983403154545245
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.17420394718647003,
+          "bad1_percent": 0.28744520811485735
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.17768554389476776,
+          "bad1_percent": 0.893123879705238
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.3207210898399353,
+          "bad1_percent": 3.7924868565839347
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.3154105246067047,
+          "bad1_percent": 6.894066966908165
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.621709406375885,
+          "bad1_percent": 7.024868880786182
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.4696482717990875,
+          "bad1_percent": 10.487831610152242
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.32221002380053204,
+        "mean_scene_bad1_percent": 3.3411472968996394
+      }
+    },
+    {
+      "name": "fp32_channels_last",
+      "amp": false,
+      "channels_last_model_and_input": true,
+      "fused_sequential_conv_bn_pairs": 0,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 8,
+          "seconds": 5.1904882680009905,
+          "median_ms": 649.4507259994862,
+          "mean_ms": 648.8044597497264,
+          "p95_ms": 651.7299609986367,
+          "fps": 1.5412808173210717,
+          "telemetry": {
+            "samples": 10,
+            "busy": {
+              "mean": 100.0,
+              "min": 100.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1700.1,
+              "min": 1699.0,
+              "max": 1703.0
+            },
+            "watts": {
+              "mean": 91.9,
+              "min": 71.0,
+              "max": 123.0
+            },
+            "junction_c": {
+              "mean": 61.4,
+              "min": 59.0,
+              "max": 63.0
+            },
+            "memory_c": {
+              "mean": 47.1,
+              "min": 47.0,
+              "max": 48.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 5,
+          "seconds": 5.287367991999417,
+          "median_ms": 1056.6939910004294,
+          "mean_ms": 1057.466600400221,
+          "p95_ms": 1057.2376300006,
+          "fps": 0.9456500866907224,
+          "telemetry": {
+            "samples": 11,
+            "busy": {
+              "mean": 100.0,
+              "min": 100.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1700.36,
+              "min": 1699.0,
+              "max": 1703.0
+            },
+            "watts": {
+              "mean": 92.55,
+              "min": 68.0,
+              "max": 131.0
+            },
+            "junction_c": {
+              "mean": 60.91,
+              "min": 57.0,
+              "max": 63.0
+            },
+            "memory_c": {
+              "mean": 46.27,
+              "min": 46.0,
+              "max": 47.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 6,
+          "seconds": 5.621488256998418,
+          "median_ms": 938.6767064988817,
+          "mean_ms": 936.9073876666031,
+          "p95_ms": 939.5571990007738,
+          "fps": 1.0673330131981253,
+          "telemetry": {
+            "samples": 11,
+            "busy": {
+              "mean": 99.64,
+              "min": 96.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1699.91,
+              "min": 1698.0,
+              "max": 1703.0
+            },
+            "watts": {
+              "mean": 111.73,
+              "min": 83.0,
+              "max": 154.0
+            },
+            "junction_c": {
+              "mean": 62.55,
+              "min": 61.0,
+              "max": 64.0
+            },
+            "memory_c": {
+              "mean": 46.27,
+              "min": 46.0,
+              "max": 47.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.1844962239265442,
+          "bad1_percent": 1.4432946056335048
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.14696736633777618,
+          "bad1_percent": 0.4743725524001872
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.18592597544193268,
+          "bad1_percent": 0.4575847722878685
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16006092727184296,
+          "bad1_percent": 0.6194468777374547
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15635520219802856,
+          "bad1_percent": 0.11647858923136657
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14674395322799683,
+          "bad1_percent": 0.3337121485665201
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.2834514081478119,
+          "bad1_percent": 1.8149021559231093
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.2597968280315399,
+          "bad1_percent": 2.119554817837547
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.33910268545150757,
+          "bad1_percent": 2.4448285486248147
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.28152045607566833,
+          "bad1_percent": 3.0424607154797725
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.343153715133667,
+          "bad1_percent": 1.95925323883068
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.34485697746276855,
+          "bad1_percent": 3.238388577843665
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.15567363798618317,
+          "bad1_percent": 0.2750814820841109
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.41719749569892883,
+          "bad1_percent": 5.0117756354361065
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.4550754427909851,
+          "bad1_percent": 6.22905098329119
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.3483079671859741,
+          "bad1_percent": 2.6351354467922192
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.26430365443229675,
+          "bad1_percent": 1.8508553733692066
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5710076689720154,
+          "bad1_percent": 9.84324413467464
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.270050048828125,
+          "bad1_percent": 2.4167096851050314
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5601744651794434,
+          "bad1_percent": 7.201935947720059
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7425612807273865,
+          "bad1_percent": 7.493761875329076
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.17370672523975372,
+          "bad1_percent": 0.2904630055753808
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.17732441425323486,
+          "bad1_percent": 0.891256721768572
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.32069161534309387,
+          "bad1_percent": 3.8031849859396014
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.3154144883155823,
+          "bad1_percent": 6.915997650283924
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.6222649216651917,
+          "bad1_percent": 7.0576011083284484
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.4683879613876343,
+          "bad1_percent": 10.299421199041769
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.3220212409893672,
+        "mean_scene_bad1_percent": 3.343694549449475
+      }
+    },
+    {
+      "name": "amp_channels_last",
+      "amp": true,
+      "channels_last_model_and_input": true,
+      "fused_sequential_conv_bn_pairs": 0,
+      "timings": [
+        {
+          "height": 384,
+          "width": 768,
+          "frames": 9,
+          "seconds": 5.099985086999368,
+          "median_ms": 566.031293999913,
+          "mean_ms": 566.6575288887543,
+          "p95_ms": 569.2096250004397,
+          "fps": 1.7647110425758614,
+          "telemetry": {
+            "samples": 11,
+            "busy": {
+              "mean": 99.91,
+              "min": 99.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1699.73,
+              "min": 1699.0,
+              "max": 1704.0
+            },
+            "watts": {
+              "mean": 102.55,
+              "min": 72.0,
+              "max": 154.0
+            },
+            "junction_c": {
+              "mean": 60.45,
+              "min": 59.0,
+              "max": 62.0
+            },
+            "memory_c": {
+              "mean": 46.73,
+              "min": 46.0,
+              "max": 48.0
+            }
+          }
+        },
+        {
+          "height": 384,
+          "width": 1248,
+          "frames": 6,
+          "seconds": 5.522292104998996,
+          "median_ms": 919.9065849998078,
+          "mean_ms": 920.3741490000539,
+          "p95_ms": 920.4828809997707,
+          "fps": 1.086505365148751,
+          "telemetry": {
+            "samples": 11,
+            "busy": {
+              "mean": 100.0,
+              "min": 100.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1700.64,
+              "min": 1699.0,
+              "max": 1704.0
+            },
+            "watts": {
+              "mean": 94.18,
+              "min": 71.0,
+              "max": 125.0
+            },
+            "junction_c": {
+              "mean": 60.55,
+              "min": 58.0,
+              "max": 63.0
+            },
+            "memory_c": {
+              "mean": 46.55,
+              "min": 46.0,
+              "max": 47.0
+            }
+          }
+        },
+        {
+          "height": 512,
+          "width": 960,
+          "frames": 7,
+          "seconds": 5.665833972998371,
+          "median_ms": 809.9989610000193,
+          "mean_ms": 809.3978792855653,
+          "p95_ms": 811.4047229992138,
+          "fps": 1.235475665781923,
+          "telemetry": {
+            "samples": 12,
+            "busy": {
+              "mean": 100.0,
+              "min": 100.0,
+              "max": 100.0
+            },
+            "mhz": {
+              "mean": 1700.5,
+              "min": 1699.0,
+              "max": 1703.0
+            },
+            "watts": {
+              "mean": 100.83,
+              "min": 77.0,
+              "max": 122.0
+            },
+            "junction_c": {
+              "mean": 62.0,
+              "min": 59.0,
+              "max": 64.0
+            },
+            "memory_c": {
+              "mean": 46.5,
+              "min": 46.0,
+              "max": 48.0
+            }
+          }
+        }
+      ],
+      "scenes": [
+        {
+          "scene": "delivery_area_1l",
+          "valid_pixels": 330771,
+          "epe": 0.18438245356082916,
+          "bad1_percent": 1.4142715050593915
+        },
+        {
+          "scene": "delivery_area_1s",
+          "valid_pixels": 203005,
+          "epe": 0.14706137776374817,
+          "bad1_percent": 0.4679687692421369
+        },
+        {
+          "scene": "delivery_area_2l",
+          "valid_pixels": 361026,
+          "epe": 0.18590067327022552,
+          "bad1_percent": 0.4553688654002758
+        },
+        {
+          "scene": "delivery_area_2s",
+          "valid_pixels": 223748,
+          "epe": 0.16040465235710144,
+          "bad1_percent": 0.6212346032143304
+        },
+        {
+          "scene": "delivery_area_3l",
+          "valid_pixels": 399215,
+          "epe": 0.15608163177967072,
+          "bad1_percent": 0.11522613128264218
+        },
+        {
+          "scene": "delivery_area_3s",
+          "valid_pixels": 263101,
+          "epe": 0.14641325175762177,
+          "bad1_percent": 0.32877108030756247
+        },
+        {
+          "scene": "electro_1l",
+          "valid_pixels": 369772,
+          "epe": 0.28354406356811523,
+          "bad1_percent": 1.8057073007150353
+        },
+        {
+          "scene": "electro_1s",
+          "valid_pixels": 224717,
+          "epe": 0.25995397567749023,
+          "bad1_percent": 2.11821980535518
+        },
+        {
+          "scene": "electro_2l",
+          "valid_pixels": 204227,
+          "epe": 0.3390355408191681,
+          "bad1_percent": 2.4257321509888503
+        },
+        {
+          "scene": "electro_2s",
+          "valid_pixels": 95712,
+          "epe": 0.28194764256477356,
+          "bad1_percent": 3.06858074222668
+        },
+        {
+          "scene": "electro_3l",
+          "valid_pixels": 266377,
+          "epe": 0.3430512845516205,
+          "bad1_percent": 1.9427352962155142
+        },
+        {
+          "scene": "electro_3s",
+          "valid_pixels": 208437,
+          "epe": 0.3444041907787323,
+          "bad1_percent": 3.1645053421417506
+        },
+        {
+          "scene": "facade_1s",
+          "valid_pixels": 196669,
+          "epe": 0.15541423857212067,
+          "bad1_percent": 0.2755899506277044
+        },
+        {
+          "scene": "forest_1s",
+          "valid_pixels": 122711,
+          "epe": 0.4173189699649811,
+          "bad1_percent": 5.017480095508961
+        },
+        {
+          "scene": "forest_2s",
+          "valid_pixels": 119039,
+          "epe": 0.45514053106307983,
+          "bad1_percent": 6.227370861650384
+        },
+        {
+          "scene": "playground_1l",
+          "valid_pixels": 216801,
+          "epe": 0.34818169474601746,
+          "bad1_percent": 2.641592981582188
+        },
+        {
+          "scene": "playground_1s",
+          "valid_pixels": 98495,
+          "epe": 0.26435551047325134,
+          "bad1_percent": 1.8579623331133561
+        },
+        {
+          "scene": "playground_2l",
+          "valid_pixels": 230422,
+          "epe": 0.5708692073822021,
+          "bad1_percent": 9.851055888760623
+        },
+        {
+          "scene": "playground_2s",
+          "valid_pixels": 125915,
+          "epe": 0.2697184681892395,
+          "bad1_percent": 2.41115037922408
+        },
+        {
+          "scene": "playground_3l",
+          "valid_pixels": 171079,
+          "epe": 0.5602229237556458,
+          "bad1_percent": 7.201351422442263
+        },
+        {
+          "scene": "playground_3s",
+          "valid_pixels": 87366,
+          "epe": 0.7424583435058594,
+          "bad1_percent": 7.492617265297713
+        },
+        {
+          "scene": "terrace_1s",
+          "valid_pixels": 132547,
+          "epe": 0.17384518682956696,
+          "bad1_percent": 0.2866907587497265
+        },
+        {
+          "scene": "terrace_2s",
+          "valid_pixels": 160672,
+          "epe": 0.17748597264289856,
+          "bad1_percent": 0.88752240589524
+        },
+        {
+          "scene": "terrains_1l",
+          "valid_pixels": 392592,
+          "epe": 0.32090869545936584,
+          "bad1_percent": 3.7998736601866567
+        },
+        {
+          "scene": "terrains_1s",
+          "valid_pixels": 255350,
+          "epe": 0.31550806760787964,
+          "bad1_percent": 6.897591541022126
+        },
+        {
+          "scene": "terrains_2l",
+          "valid_pixels": 262738,
+          "epe": 0.6214770674705505,
+          "bad1_percent": 7.024868880786182
+        },
+        {
+          "scene": "terrains_2s",
+          "valid_pixels": 191603,
+          "epe": 0.4686877429485321,
+          "bad1_percent": 10.356831573618368
+        }
+      ],
+      "accuracy": {
+        "count": 27,
+        "mean_scene_epe": 0.32199160589112175,
+        "mean_scene_bad1_percent": 3.339180429282034
+      }
+    }
+  ],
+  "convolutions": [
+    {
+      "tag": "partial_3x3",
+      "module": "fnet.backbone.stages_0.blocks.0.spatial_mixing.partial_conv3",
+      "mode": "fp32_nchw",
+      "input_shape": [
+        1,
+        10,
+        96,
+        312
+      ],
+      "weight_shape": [
+        10,
+        10,
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ],
+      "padding": [
+        1,
+        1
+      ],
+      "groups": 1,
+      "calls": 16622,
+      "mean_ms": 0.09024556226688331,
+      "mae_vs_fp32": 0.0,
+      "max_abs_vs_fp32": 0.0,
+      "finite": true,
+      "telemetry": {
+        "samples": 3,
+        "busy": {
+          "mean": 61.33,
+          "min": 60.0,
+          "max": 62.0
+        },
+        "mhz": {
+          "mean": 1670.67,
+          "min": 1639.0,
+          "max": 1687.0
+        },
+        "watts": {
+          "mean": 81.67,
+          "min": 77.0,
+          "max": 85.0
+        },
+        "junction_c": {
+          "mean": 54.0,
+          "min": 51.0,
+          "max": 56.0
+        },
+        "memory_c": {
+          "mean": 46.33,
+          "min": 46.0,
+          "max": 47.0
+        }
+      }
+    },
+    {
+      "tag": "partial_3x3",
+      "module": "fnet.backbone.stages_0.blocks.0.spatial_mixing.partial_conv3",
+      "mode": "amp_nchw",
+      "input_shape": [
+        1,
+        10,
+        96,
+        312
+      ],
+      "weight_shape": [
+        10,
+        10,
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ],
+      "padding": [
+        1,
+        1
+      ],
+      "groups": 1,
+      "calls": 13722,
+      "mean_ms": 0.1093159433027875,
+      "mae_vs_fp32": 0.001479994272813201,
+      "max_abs_vs_fp32": 0.013174057006835938,
+      "finite": true,
+      "telemetry": {
+        "samples": 3,
+        "busy": {
+          "mean": 75.33,
+          "min": 73.0,
+          "max": 78.0
+        },
+        "mhz": {
+          "mean": 1691.0,
+          "min": 1689.0,
+          "max": 1694.0
+        },
+        "watts": {
+          "mean": 75.0,
+          "min": 73.0,
+          "max": 77.0
+        },
+        "junction_c": {
+          "mean": 52.67,
+          "min": 50.0,
+          "max": 54.0
+        },
+        "memory_c": {
+          "mean": 45.67,
+          "min": 45.0,
+          "max": 46.0
+        }
+      }
+    },
+    {
+      "tag": "partial_3x3",
+      "module": "fnet.backbone.stages_0.blocks.0.spatial_mixing.partial_conv3",
+      "mode": "fp32_channels_last",
+      "input_shape": [
+        1,
+        10,
+        96,
+        312
+      ],
+      "weight_shape": [
+        10,
+        10,
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ],
+      "padding": [
+        1,
+        1
+      ],
+      "groups": 1,
+      "calls": 4360,
+      "mean_ms": 0.34404108256873994,
+      "mae_vs_fp32": 1.6972425953554193e-07,
+      "max_abs_vs_fp32": 2.086162567138672e-06,
+      "finite": true,
+      "telemetry": {
+        "samples": 3,
+        "busy": {
+          "mean": 89.0,
+          "min": 88.0,
+          "max": 90.0
+        },
+        "mhz": {
+          "mean": 1698.33,
+          "min": 1698.0,
+          "max": 1699.0
+        },
+        "watts": {
+          "mean": 119.67,
+          "min": 118.0,
+          "max": 121.0
+        },
+        "junction_c": {
+          "mean": 62.67,
+          "min": 57.0,
+          "max": 66.0
+        },
+        "memory_c": {
+          "mean": 45.0,
+          "min": 44.0,
+          "max": 46.0
+        }
+      }
+    },
+    {
+      "tag": "partial_3x3",
+      "module": "fnet.backbone.stages_0.blocks.0.spatial_mixing.partial_conv3",
+      "mode": "amp_channels_last",
+      "input_shape": [
+        1,
+        10,
+        96,
+        312
+      ],
+      "weight_shape": [
+        10,
+        10,
+        3,
+        3
+      ],
+      "stride": [
+        1,
+        1
+      ],
+      "padding": [
+        1,
+        1
+      ],
+      "groups": 1,
+      "calls": 4095,
+      "mean_ms": 0.3663510317462599,
+      "mae_vs_fp32": 0.0007133770268410444,
+      "max_abs_vs_fp32": 0.00733184814453125,
+      "finite": true,
+      "telemetry": {
+        "samples": 3,
+        "busy": {
+          "mean": 93.0,
+          "min": 92.0,
+          "max": 94.0
+        },
+        "mhz": {
+          "mean": 1699.33,
+          "min": 1698.0,
+          "max": 1702.0
+        },
+        "watts": {
+          "mean": 117.0,
+          "min": 115.0,
+          "max": 118.0
+        },
+        "junction_c": {
+          "mean": 61.0,
+          "min": 56.0,
+          "max": 64.0
+        },
+        "memory_c": {
+          "mean": 44.67,
+          "min": 44.0,
+          "max": 45.0
+        }
+      }
+    }
+  ],
+  "error": null,
+  "environment": {
+    "torch": "2.10.0+rocm7.0",
+    "hip": "7.0.51831",
+    "arch": "gfx906:sramecc+:xnack-",
+    "power_cap_w": 190.0,
+    "performance_level": "auto"
+  },
+  "alarm": false,
+  "monitor_error": null,
+  "external_termination_observation": {
+    "status": "SIGBUS, exit code 135",
+    "evidence": "Kernel reported poisoned-memory consumption, sent SIGBUS, automatically reset the GPU, and saved a bad page; 3 reserved pages and UMC 198 corrected / 3 uncorrected errors observed afterward.",
+    "completeness": "Six model configurations and four measurements of one convolution finished. Remaining convolution tests and soak did not run. The checkpointed error=null and alarm=false fields predate abnormal termination and are not final health status. Telemetry was last checkpointed before the crash."
+  }
+}

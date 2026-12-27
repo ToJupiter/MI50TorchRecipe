@@ -1,0 +1,11 @@
+Input: 4 supplied UE records, UMC 1, channel 20, 116 bytes, checksum 0x9c verified.
+stock     live_add          rc=0 table_valid=1 restored=4 reserve_calls=4 0x003d1e05 0x003d0a25 0x003d1e45 0x003d1e85
+stock     empty_boot        rc=0 table_valid=1 restored=0 reserve_calls=0
+stock     four_page_boot    rc=0 table_valid=0 restored=0 reserve_calls=0
+candidate live_add          rc=0 table_valid=1 restored=4 reserve_calls=4 0x003d1e05 0x003d0a25 0x003d1e45 0x003d1e85
+candidate empty_boot        rc=0 table_valid=1 restored=0 reserve_calls=0
+candidate four_page_boot    rc=0 table_valid=1 restored=4 reserve_calls=4 0x003d1e05 0x003d0a25 0x003d1e45 0x003d1e85
+candidate one_page_boot     rc=0 table_valid=1 restored=1 reserve_calls=1 0x003d1e05
+candidate tagged_boot       rc=0 table_valid=1 restored=4 reserve_calls=4 0x003d1e05 0x003d0a25 0x003d1e45 0x003d1e85
+candidate duplicate_boot    rc=0 table_valid=1 restored=3 reserve_calls=3 0x003d1e05 0x003d0a25 0x003d1e45
+PASS. Simulated reservation requests only. No GPU or EEPROM access.

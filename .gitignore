@@ -11,3 +11,4 @@ wheels/
 
 # Local GPU VBIOS dumps (not redistributed)
 gpu-boost/roms/*.rom
+benchmarks/prompts.md

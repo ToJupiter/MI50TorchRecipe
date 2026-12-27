@@ -1,0 +1,110 @@
+{
+  "scope": "Offline capacity and bandwidth arithmetic. Assumes the UMC 6.1.1 RAS mapping for the page model. No flash, register writes, allocation or benchmark.",
+  "firmware": {
+    "version": "113-D1640600-104",
+    "cached_image_sha256": "845de2414ef91cffad2a3996beadda5f6d2b33975b2c2eb2c7a38733f94ab10d",
+    "vram_info_version": "2.3",
+    "v9_profiles": [
+      {
+        "profile": 0,
+        "MiB": 16384,
+        "channel_enable": "0xffffffff",
+        "channels": 32,
+        "bits_each": 128,
+        "part": "default"
+      },
+      {
+        "profile": 1,
+        "MiB": 16384,
+        "channel_enable": "0xffffffff",
+        "channels": 32,
+        "bits_each": 128,
+        "part": "H5VR32ESA4H_CL24"
+      },
+      {
+        "profile": 2,
+        "MiB": 16384,
+        "channel_enable": "0xffffffff",
+        "channels": 32,
+        "bits_each": 128,
+        "part": "KHA844801X_CL24"
+      }
+    ],
+    "dram_data_remap_offset": 0
+  },
+  "geometry": {
+    "nominal_MiB": 16384,
+    "reported_MiB": 16368,
+    "channels": 32,
+    "width_bits": 4096,
+    "max_MCLK_MHz": 1000,
+    "DDR_peak_GB_s": 1024.0
+  },
+  "faults": {
+    "UMC": 1,
+    "local_channel": 1,
+    "logical_channel": 20,
+    "retired_bytes": 16384,
+    "events": [
+      {
+        "channel_address": "0x1e8f0200",
+        "translated": "0x3d1e05400",
+        "PFN": "0x003d1e05",
+        "offset_in_stripe": "0x1400",
+        "offset_in_page": "0x400",
+        "position_MiB": 15646.0205078125
+      },
+      {
+        "channel_address": "0x1e851240",
+        "translated": "0x3d0a25440",
+        "PFN": "0x003d0a25",
+        "offset_in_stripe": "0x1440",
+        "offset_in_page": "0x440",
+        "position_MiB": 15626.145568847656
+      },
+      {
+        "channel_address": "0x1e8f2200",
+        "translated": "0x3d1e45400",
+        "PFN": "0x003d1e45",
+        "offset_in_stripe": "0x1400",
+        "offset_in_page": "0x400",
+        "position_MiB": 15646.2705078125
+      },
+      {
+        "channel_address": "0x1e8f4200",
+        "translated": "0x3d1e85400",
+        "PFN": "0x003d1e85",
+        "offset_in_stripe": "0x1400",
+        "offset_in_page": "0x400",
+        "position_MiB": 15646.5205078125
+      }
+    ],
+    "recorded_addresses_below_each_MiB_cutoff": {
+      "16368": 4,
+      "15872": 4,
+      "15360": 0
+    }
+  },
+  "ideal_31_channel_hypothesis_only": {
+    "lost_fraction": 0.03125,
+    "loss_MiB": 512,
+    "loss_peak_GB_s": 32.0,
+    "remaining_MiB": 15872,
+    "remaining_width_bits": 3968,
+    "remaining_peak_GB_s": 992.0
+  },
+  "page_exclusion_model_only": {
+    "stripe_B": 8192,
+    "slice_B": 256,
+    "channel20_range_in_stripe": [
+      "0x1400",
+      "0x14ff"
+    ],
+    "GPU_page_B": 4096,
+    "total_pages": 4190208,
+    "overlapping_pages": 2095104,
+    "remaining_MiB": 8184,
+    "ideal_peak_GB_s_for_remaining_pages_only": 512.0,
+    "v1_table_max_records": 10921
+  }
+}

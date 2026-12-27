@@ -1,0 +1,107 @@
+{
+  "meaning": "A match confirms page bookkeeping only. This does not certify memory health.",
+  "live": {
+    "driver_source_id": "49C10FFF38C2D15B6F1755E",
+    "power_cap_w": 190.0,
+    "dpm": "auto",
+    "powerplay_match": true,
+    "pages": {
+      "0x003d1e05": "R",
+      "0x003d0a25": "R",
+      "0x003d1e45": "R",
+      "0x003d1e85": "R"
+    },
+    "missing_baseline_pages": [],
+    "additional_pages": [],
+    "unreserved_pages": []
+  },
+  "eeprom": {
+    "rows": [
+      {
+        "utc": "2026-12-27T03:43:35+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f0200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e05400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e05",
+        "journal": {
+          "poison_utc": "2026-12-27T03:43:35.137395+00:00",
+          "consumer_client_id": 13,
+          "one_page_saved_utc": "2026-12-27T03:43:35.178817+00:00",
+          "reset_success_utc": "2026-12-27T03:43:37.876797+00:00"
+        }
+      },
+      {
+        "utc": "2026-12-27T03:44:02+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e851240",
+        "nps_tag": 0,
+        "translated_address": "0x3d0a25440",
+        "offset_in_page": "0x440",
+        "page": "0x003d0a25",
+        "journal": {
+          "poison_utc": "2026-12-27T03:44:02.462335+00:00",
+          "consumer_client_id": 13,
+          "one_page_saved_utc": "2026-12-27T03:44:02.510803+00:00",
+          "reset_success_utc": "2026-12-27T03:44:05.204795+00:00"
+        }
+      },
+      {
+        "utc": "2026-12-27T07:11:41+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f2200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e45400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e45",
+        "journal": {
+          "poison_utc": "2026-12-27T07:11:41.106357+00:00",
+          "consumer_client_id": 13,
+          "one_page_saved_utc": "2026-12-27T07:11:41.156801+00:00",
+          "reset_success_utc": "2026-12-27T07:11:43.852803+00:00"
+        }
+      },
+      {
+        "utc": "2026-12-27T09:50:56+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f4200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e85400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e85",
+        "journal": {
+          "poison_utc": "2026-12-27T09:50:56.901334+00:00",
+          "consumer_client_id": 12,
+          "one_page_saved_utc": "2026-12-27T09:50:56.953817+00:00",
+          "reset_success_utc": "2026-12-27T09:50:59.653815+00:00"
+        }
+      }
+    ],
+    "channel_counts": {
+      "20": 4
+    },
+    "checksum": "0x9c",
+    "reconstructed_checksum_ok": true,
+    "missing_from_table": [],
+    "extra_in_table": []
+  },
+  "checks_match": true,
+  "source": "Host debugfs text supplied by user, with chat formatting removed. Checked against live sysfs and the current boot journal.",
+  "verified_utc": "2026-12-27T10:16:51.909920+00:00",
+  "table_text_sha256": "d5c3a741f16a78b171694c4fa458f8743b79f6a9bd1458a483ee999d761e6610",
+  "umc_counts": {
+    "ue": 4,
+    "ce": 198,
+    "de": 0
+  },
+  "replay_scope": "Offline, using the driver C record decoder with bytes reconstructed from the four printed records. Hardware storage and reservation simulated."
+}

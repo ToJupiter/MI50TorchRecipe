@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "utc": "2026-12-27T11:38:15.348327+00:00",
+    "ce": 198,
+    "ue": 4,
+    "de": 0,
+    "pages": "0x003d1e05 : 0x00001000 : R|0x003d0a25 : 0x00001000 : R|0x003d1e45 : 0x00001000 : R|0x003d1e85 : 0x00001000 : R",
+    "fatal": 0,
+    "poison_creation": 0,
+    "poison_consumption": 4,
+    "busy": 0.0,
+    "mhz": 857.0,
+    "watts": 18.0,
+    "junction_c": 33.0,
+    "memory_c": 34.0,
+    "cap_w": 190.0,
+    "perf": "auto"
+  },
+  "final": {
+    "utc": "2026-12-27T11:38:26.404994+00:00",
+    "ce": 198,
+    "ue": 4,
+    "de": 0,
+    "pages": "0x003d1e05 : 0x00001000 : R|0x003d0a25 : 0x00001000 : R|0x003d1e45 : 0x00001000 : R|0x003d1e85 : 0x00001000 : R",
+    "fatal": 0,
+    "poison_creation": 0,
+    "poison_consumption": 4,
+    "busy": 0.0,
+    "mhz": 856.0,
+    "watts": 18.0,
+    "junction_c": 33.0,
+    "memory_c": 34.0,
+    "cap_w": 190.0,
+    "perf": "auto"
+  },
+  "duration_s": 10.063,
+  "telemetry_samples": 32,
+  "workload_exit_code": -11,
+  "stop_reason": "workload exited unsuccessfully: -11",
+  "error": null,
+  "note": "Polling cannot prevent an ECC error or automatic reset. The candidate convolution was not proven to cause the fault."
+}

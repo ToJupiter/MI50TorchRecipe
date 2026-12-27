@@ -1,0 +1,28 @@
+--- a/amd/amdgpu/amdgpu_ras.c
++++ b/amd/amdgpu/amdgpu_ras.c
+@@ -3019,6 +3019,25 @@
+ 
+ 	if (!con || !con->eh_data || !bps || pages <= 0)
+ 		return 0;
++
++	/*
++	 * Vega20 stores one GPU PFN per v1 record. It has no MCA-to-PA
++	 * callback and no groups of records to detect. Use the same
++	 * locked restore path as for a freshly reported physical page.
++	 * Strip partition metadata only from the decoded RAM copy.
++	 */
++	if (from_rom && amdgpu_ip_version(adev, UMC_HWIP, 0) == IP_VERSION(6, 1, 1) &&
++	    control->tbl_hdr.version == RAS_TABLE_VER_V1 &&
++	    adev->umc.retire_unit == 1 && adev->umc.ras &&
++	    !adev->umc.ras->convert_ras_err_addr) {
++		for (i = 0; i < pages; i++)
++			bps[i].retired_page &= ~(UMC_NPS_MASK << UMC_NPS_SHIFT);
++
++		mutex_lock(&con->recovery_lock);
++		ret = __amdgpu_ras_restore_bad_pages(adev, bps, pages);
++		mutex_unlock(&con->recovery_lock);
++		return ret;
++	}
+ 
+ 	if (from_rom) {
+ 		err_data.err_addr =

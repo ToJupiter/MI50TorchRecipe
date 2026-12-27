@@ -1,0 +1,98 @@
+{
+  "capture_utc": "2026-12-27T10:10:15.415064+00:00",
+  "kernel": "6.8.0-146-generic",
+  "amdgpu_dkms": "1:6.14.14.30100200-2226257.24.04",
+  "ip": {
+    "UMC": "6.1.1",
+    "MP0": "11.0.2",
+    "NBIF": "7.4.0"
+  },
+  "gpu": {
+    "device": "0x66a1",
+    "subsystem_device": "0x081e",
+    "mem_info_vram_vendor": "hynix",
+    "mem_info_vram_total": "17163091968",
+    "vbios_version": "113-D1640600-104",
+    "vbios_build": "527947",
+    "ras/umc_err_count": "ue: 4\nce: 198\nde: 0",
+    "ras/gfx_err_count": "ue: 0\nce: 0",
+    "ras/features": "feature mask: 0x105",
+    "ras/version": "table version: 0x10000",
+    "ras/event_state": "current seqno: 4\nFatal Error: count:0, last_seqno:9223372036854775808\nPoison Creation: count:0, last_seqno:9223372036854775808\nPoison Consumption: count:4, last_seqno:4"
+  },
+  "aer_totals": [
+    "TOTAL_ERR_COR 0",
+    "TOTAL_ERR_NONFATAL 0",
+    "TOTAL_ERR_FATAL 0"
+  ],
+  "audit": {
+    "meaning": "A match confirms page bookkeeping only. This does not certify memory health.",
+    "live": {
+      "driver_source_id": "49C10FFF38C2D15B6F1755E",
+      "power_cap_w": 190.0,
+      "dpm": "auto",
+      "powerplay_match": true,
+      "pages": {
+        "0x003d1e05": "R",
+        "0x003d0a25": "R",
+        "0x003d1e45": "R",
+        "0x003d1e85": "R"
+      },
+      "missing_baseline_pages": [],
+      "additional_pages": [],
+      "unreserved_pages": []
+    },
+    "checks_match": true
+  },
+  "cached_legacy_image": {
+    "size": 59904,
+    "sha256": "845de2414ef91cffad2a3996beadda5f6d2b33975b2c2eb2c7a38733f94ab10d",
+    "checksum_mod_256": 0,
+    "firmware_capability": "0x5",
+    "mem_module_id": 1,
+    "umc_config": "0x6",
+    "memory_profiles": [
+      {
+        "index": 0,
+        "pn": "default",
+        "size_mb": 16384,
+        "channels": 32,
+        "bits_per_channel": 128,
+        "vendor": 0
+      },
+      {
+        "index": 1,
+        "pn": "H5VR32ESA4H_CL24",
+        "size_mb": 16384,
+        "channels": 32,
+        "bits_per_channel": 128,
+        "vendor": 6
+      },
+      {
+        "index": 2,
+        "pn": "KHA844801X_CL24",
+        "size_mb": 16384,
+        "channels": 32,
+        "bits_per_channel": 128,
+        "vendor": 1
+      }
+    ],
+    "embedded_pp_equals_live": true
+  },
+  "build": {
+    "loaded_srcversion": "49C10FFF38C2D15B6F1755E",
+    "disk_srcversion": "49C10FFF38C2D15B6F1755E",
+    "stock_relink_srcversion": "49C10FFF38C2D15B6F1755E",
+    "candidate_srcversion": "74DF36DE6DE3E1CF3E35F87",
+    "candidate_vermagic": "6.8.0-146-generic SMP preempt mod_unload modversions",
+    "installed_vermagic": "6.8.0-146-generic SMP preempt mod_unload modversions",
+    "candidate_loaded": false,
+    "stock_ras_c_sha256": "5c9ac39c782deda411cfee4dc9dec9583cdee8449f5073803ddb8727ff87a67d",
+    "candidate_ras_c_sha256": "5954119557c2e47dc756d4e63abedee649962ab2bef1f58ae4dcfc7e36664a36",
+    "patch_sha256": "8529beb63174e7af0f50da5a2e7d2244003699596db82ab8fdf1acae189cdaa7",
+    "rocm_702_tag": "9a5705f42d162ff57607f887009fe21a4d31942b",
+    "ras_c_equals_amd_702": true
+  },
+  "eeprom_debugfs_read": false,
+  "eeprom_debugfs_read_context": "Initial unprivileged snapshot only. Host-supplied debugfs capture subsequently verified in mi50-eeprom-verification.json."
+}

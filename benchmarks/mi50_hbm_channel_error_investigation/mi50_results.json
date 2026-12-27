@@ -1,0 +1,152 @@
+{
+  "environment": {
+    "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+    "torch": "2.10.0+rocm7.0",
+    "hip": "7.0.51831",
+    "kernel": "6.8.0-146-generic",
+    "hsa_sdma": "0",
+    "hsa_interrupt": "0",
+    "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+  },
+  "tests": {
+    "fp16_matmul_correctness": {
+      "status": "pass",
+      "shape": [
+        128,
+        128
+      ],
+      "max_abs_error": 0.01558685302734375,
+      "mean_abs_error": 0.0015697999624535441
+    },
+    "fp16_matmul": {
+      "status": "pass",
+      "shape": [
+        4096,
+        4096,
+        4096
+      ],
+      "dtype": "torch.float16",
+      "flops_per_call": 137438953472,
+      "tflops_median": 9.95804918661929,
+      "median_ms": 13.801794999835693,
+      "mean_ms": 13.816653200077175,
+      "min_ms": 13.754513000094448,
+      "p90_ms": 13.867027000287635,
+      "iterations": 15,
+      "warmup": 5
+    },
+    "fp32_matmul": {
+      "status": "pass",
+      "shape": [
+        4096,
+        4096,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "flops_per_call": 137438953472,
+      "tflops_median": 9.436280486496312,
+      "median_ms": 14.564950000021781,
+      "mean_ms": 14.548933066635072,
+      "min_ms": 14.408297000045422,
+      "p90_ms": 14.606087000174739,
+      "iterations": 15,
+      "warmup": 5
+    },
+    "gpu_memory_copy": {
+      "status": "pass",
+      "buffer_bytes": 268435456,
+      "gb_per_s_read_plus_write": 773.5769488702883,
+      "median_ms": 0.6940110001778521,
+      "mean_ms": 0.6937365332911819,
+      "min_ms": 0.6822089999332093,
+      "p90_ms": 0.6978520000302524,
+      "iterations": 15,
+      "warmup": 5
+    },
+    "cost_volume_conv3d_fp16": {
+      "status": "pass",
+      "input_shape": [
+        1,
+        8,
+        24,
+        96,
+        160
+      ],
+      "output_shape": [
+        1,
+        16,
+        24,
+        96,
+        160
+      ],
+      "dtype": "float16",
+      "conv_flops_excluding_bias": 2548039680,
+      "effective_tflops": 0.964122444694753,
+      "median_ms": 2.6428589999341057,
+      "mean_ms": 2.6509837333226947,
+      "min_ms": 2.6332910001656273,
+      "p90_ms": 2.672122000149102,
+      "iterations": 15,
+      "warmup": 5
+    },
+    "synthetic_sad_stereo": {
+      "status": "pass",
+      "image_shape": [
+        256,
+        512
+      ],
+      "known_disparity_px": 7,
+      "candidates": 16,
+      "valid_epe_px": 0.0,
+      "fps": 1421.1610883973826,
+      "median_ms": 0.7036500001049717,
+      "mean_ms": 0.7983400000436328,
+      "min_ms": 0.6595099998776277,
+      "p90_ms": 0.9495599997535464,
+      "iterations": 15,
+      "warmup": 5
+    },
+    "tiny_untrained_stereo_cnn_fp16": {
+      "status": "pass",
+      "input_shape": [
+        1,
+        6,
+        384,
+        768
+      ],
+      "output_shape": [
+        1,
+        1,
+        96,
+        192
+      ],
+      "dtype": "torch.float16",
+      "parameters": 75937,
+      "peak_allocated_bytes_process": 63200256,
+      "fps": 2100.9859924761113,
+      "median_ms": 0.47596700005669845,
+      "mean_ms": 0.47857953341008397,
+      "min_ms": 0.457948000075703,
+      "p90_ms": 0.4882590001216158,
+      "iterations": 15,
+      "warmup": 5
+    }
+  },
+  "devices": [
+    {
+      "index": 0,
+      "name": "AMD Radeon (TM) Pro VII",
+      "arch": "gfx906:sramecc+:xnack-",
+      "memory_bytes": 17163091968,
+      "compute_units": 60
+    },
+    {
+      "index": 1,
+      "name": "AMD Radeon Graphics",
+      "arch": "gfx90c:xnack-",
+      "memory_bytes": 24091697152,
+      "compute_units": 7
+    }
+  ],
+  "selected_device": 0
+}

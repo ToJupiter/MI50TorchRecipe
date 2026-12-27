@@ -1,0 +1,689 @@
+{
+  "note": "Samples at approximately 1 second; phase aggregates include only readings with GPU busy >=90%. Consecutive blocks with short gaps, not one continuous kernel. Telemetry readings are snapshots.",
+  "thermal_stop_c": 85,
+  "alarm": [],
+  "statistics": {
+    "opencl_fp32_burn": {
+      "all_busy_samples": {
+        "samples": 90,
+        "sclk_mhz": {
+          "mean": 1699.84,
+          "min": 1698.0,
+          "max": 1704.0
+        },
+        "power_w": {
+          "mean": 140.27,
+          "min": 130.0,
+          "max": 147.0
+        },
+        "junction_c": {
+          "mean": 69.99,
+          "min": 57.0,
+          "max": 75.0
+        },
+        "memory_c": {
+          "mean": 47.88,
+          "min": 37.0,
+          "max": 52.0
+        },
+        "edge_c": {
+          "mean": 48.74,
+          "min": 37.0,
+          "max": 53.0
+        },
+        "busy_percent": {
+          "mean": 98.09,
+          "min": 96.0,
+          "max": 99.0
+        }
+      },
+      "first_30_busy_samples": {
+        "samples": 30,
+        "sclk_mhz": {
+          "mean": 1700.3,
+          "min": 1698.0,
+          "max": 1704.0
+        },
+        "power_w": {
+          "mean": 139.13,
+          "min": 131.0,
+          "max": 145.0
+        },
+        "junction_c": {
+          "mean": 64.57,
+          "min": 57.0,
+          "max": 69.0
+        },
+        "memory_c": {
+          "mean": 43.37,
+          "min": 37.0,
+          "max": 47.0
+        },
+        "edge_c": {
+          "mean": 43.77,
+          "min": 37.0,
+          "max": 48.0
+        },
+        "busy_percent": {
+          "mean": 98.07,
+          "min": 96.0,
+          "max": 99.0
+        }
+      },
+      "last_30_busy_samples": {
+        "samples": 30,
+        "sclk_mhz": {
+          "mean": 1699.4,
+          "min": 1698.0,
+          "max": 1703.0
+        },
+        "power_w": {
+          "mean": 141.27,
+          "min": 133.0,
+          "max": 146.0
+        },
+        "junction_c": {
+          "mean": 74.0,
+          "min": 71.0,
+          "max": 75.0
+        },
+        "memory_c": {
+          "mean": 51.47,
+          "min": 50.0,
+          "max": 52.0
+        },
+        "edge_c": {
+          "mean": 52.37,
+          "min": 52.0,
+          "max": 53.0
+        },
+        "busy_percent": {
+          "mean": 98.23,
+          "min": 97.0,
+          "max": 99.0
+        }
+      }
+    },
+    "pytorch_fp16_gemm": {
+      "all_busy_samples": {
+        "samples": 68,
+        "sclk_mhz": {
+          "mean": 1366.34,
+          "min": 1325.0,
+          "max": 1490.0
+        },
+        "power_w": {
+          "mean": 189.9,
+          "min": 159.0,
+          "max": 205.0
+        },
+        "junction_c": {
+          "mean": 80.09,
+          "min": 65.0,
+          "max": 83.0
+        },
+        "memory_c": {
+          "mean": 55.94,
+          "min": 51.0,
+          "max": 58.0
+        },
+        "edge_c": {
+          "mean": 54.79,
+          "min": 48.0,
+          "max": 57.0
+        },
+        "busy_percent": {
+          "mean": 99.66,
+          "min": 95.0,
+          "max": 100.0
+        }
+      },
+      "first_30_busy_samples": {
+        "samples": 30,
+        "sclk_mhz": {
+          "mean": 1363.67,
+          "min": 1326.0,
+          "max": 1490.0
+        },
+        "power_w": {
+          "mean": 192.0,
+          "min": 183.0,
+          "max": 205.0
+        },
+        "junction_c": {
+          "mean": 79.23,
+          "min": 65.0,
+          "max": 81.0
+        },
+        "memory_c": {
+          "mean": 55.27,
+          "min": 51.0,
+          "max": 57.0
+        },
+        "edge_c": {
+          "mean": 54.1,
+          "min": 48.0,
+          "max": 56.0
+        },
+        "busy_percent": {
+          "mean": 99.63,
+          "min": 95.0,
+          "max": 100.0
+        }
+      },
+      "last_30_busy_samples": {
+        "samples": 30,
+        "sclk_mhz": {
+          "mean": 1364.17,
+          "min": 1325.0,
+          "max": 1405.0
+        },
+        "power_w": {
+          "mean": 189.17,
+          "min": 179.0,
+          "max": 197.0
+        },
+        "junction_c": {
+          "mean": 80.8,
+          "min": 71.0,
+          "max": 83.0
+        },
+        "memory_c": {
+          "mean": 56.57,
+          "min": 53.0,
+          "max": 58.0
+        },
+        "edge_c": {
+          "mean": 55.4,
+          "min": 51.0,
+          "max": 57.0
+        },
+        "busy_percent": {
+          "mean": 99.73,
+          "min": 99.0,
+          "max": 100.0
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 1,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11643.20 GFLOP/s fp32 (10.00 s, 2962 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 2,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11616.24 GFLOP/s fp32 (10.00 s, 2955 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 3,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11642.08 GFLOP/s fp32 (10.00 s, 2961 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 4,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11632.53 GFLOP/s fp32 (10.00 s, 2959 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 5,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11632.01 GFLOP/s fp32 (10.00 s, 2959 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 6,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11638.99 GFLOP/s fp32 (10.00 s, 2960 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 7,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11640.47 GFLOP/s fp32 (10.00 s, 2961 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 8,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11636.77 GFLOP/s fp32 (10.00 s, 2960 launches)\n"
+    },
+    {
+      "phase": "opencl_fp32_burn",
+      "block": 9,
+      "returncode": 0,
+      "output": "device: gfx900:xnack- (60 CUs), 122880 threads, 20000 iters/launch, 10 s\nrunning...\nachieved 11638.75 GFLOP/s fp32 (10.00 s, 2960 launches)\n"
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 1,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.2867800378473, \"median_ms\": 67.50945400017372, \"mean_ms\": 67.51434555835658, \"min_ms\": 67.09973199940578, \"p90_ms\": 67.70301899996412, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-1.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.2867800378473,
+            "median_ms": 67.50945400017372,
+            "mean_ms": 67.51434555835658,
+            "min_ms": 67.09973199940578,
+            "p90_ms": 67.70301899996412,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 2,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.27660930499931, \"median_ms\": 67.5516384999355, \"mean_ms\": 67.55958457494368, \"min_ms\": 67.17599800140306, \"p90_ms\": 67.77167200016265, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-2.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.27660930499931,
+            "median_ms": 67.5516384999355,
+            "mean_ms": 67.55958457494368,
+            "min_ms": 67.17599800140306,
+            "p90_ms": 67.77167200016265,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 3,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.30791950966991, \"median_ms\": 67.42194349953934, \"mean_ms\": 67.42720615834514, \"min_ms\": 66.94929400146066, \"p90_ms\": 67.64721599938639, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-3.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.30791950966991,
+            "median_ms": 67.42194349953934,
+            "mean_ms": 67.42720615834514,
+            "min_ms": 66.94929400146066,
+            "p90_ms": 67.64721599938639,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 4,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.31797721229329, \"median_ms\": 67.38038749972475, \"mean_ms\": 67.40329140836063, \"min_ms\": 66.95648800086929, \"p90_ms\": 67.68311400082894, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-4.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.31797721229329,
+            "median_ms": 67.38038749972475,
+            "mean_ms": 67.40329140836063,
+            "min_ms": 66.95648800086929,
+            "p90_ms": 67.68311400082894,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 5,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.296414939756783, \"median_ms\": 67.46954049958731, \"mean_ms\": 67.48121670822609, \"min_ms\": 67.02500199935457, \"p90_ms\": 67.71293599922501, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-5.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.296414939756783,
+            "median_ms": 67.46954049958731,
+            "mean_ms": 67.48121670822609,
+            "min_ms": 67.02500199935457,
+            "p90_ms": 67.71293599922501,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 6,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.23624608699441, \"median_ms\": 67.71957149976515, \"mean_ms\": 67.73096731668981, \"min_ms\": 67.32357299915748, \"p90_ms\": 67.90465099948051, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-6.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.23624608699441,
+            "median_ms": 67.71957149976515,
+            "mean_ms": 67.73096731668981,
+            "min_ms": 67.32357299915748,
+            "p90_ms": 67.90465099948051,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 7,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.27888974029204, \"median_ms\": 67.54217549951136, \"mean_ms\": 67.53193897496506, \"min_ms\": 67.13765600034094, \"p90_ms\": 67.73423799859302, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-7.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.27888974029204,
+            "median_ms": 67.54217549951136,
+            "mean_ms": 67.53193897496506,
+            "min_ms": 67.13765600034094,
+            "p90_ms": 67.73423799859302,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    },
+    {
+      "phase": "pytorch_fp16_gemm",
+      "block": 8,
+      "returncode": 0,
+      "output": "RUN fp16_matmul\nPASS fp16_matmul {\"shape\": [8192, 8192, 8192], \"dtype\": \"torch.float16\", \"flops_per_call\": 1099511627776, \"tflops_median\": 16.307893991191506, \"median_ms\": 67.42204900092474, \"mean_ms\": 67.42179502504466, \"min_ms\": 67.04825900123978, \"p90_ms\": 67.6192800001445, \"iterations\": 120, \"warmup\": 5}\nRESULTS /tmp/mi50-sustained-96431-8.json\n",
+      "result": {
+        "environment": {
+          "python": "3.11.13 (main, Jul  1 2025, 18:36:38) [Clang 20.1.4 ]",
+          "torch": "2.10.0+rocm7.0",
+          "hip": "7.0.51831",
+          "kernel": "6.8.0-146-generic",
+          "hsa_sdma": "0",
+          "hsa_interrupt": "0",
+          "rocblas_tensile_libpath": "/opt/rocm/lib/rocblas/library"
+        },
+        "tests": {
+          "fp16_matmul": {
+            "status": "pass",
+            "shape": [
+              8192,
+              8192,
+              8192
+            ],
+            "dtype": "torch.float16",
+            "flops_per_call": 1099511627776,
+            "tflops_median": 16.307893991191506,
+            "median_ms": 67.42204900092474,
+            "mean_ms": 67.42179502504466,
+            "min_ms": 67.04825900123978,
+            "p90_ms": 67.6192800001445,
+            "iterations": 120,
+            "warmup": 5
+          }
+        },
+        "devices": [
+          {
+            "index": 0,
+            "name": "AMD Radeon (TM) Pro VII",
+            "arch": "gfx906:sramecc+:xnack-",
+            "memory_bytes": 17163091968,
+            "compute_units": 60
+          },
+          {
+            "index": 1,
+            "name": "AMD Radeon Graphics",
+            "arch": "gfx90c:xnack-",
+            "memory_bytes": 24091697152,
+            "compute_units": 7
+          }
+        ],
+        "selected_device": 0
+      }
+    }
+  ]
+}

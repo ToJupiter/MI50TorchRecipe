@@ -1,0 +1,232 @@
+{
+  "scope": "Static ATOM control flow, driver data and counterfactual arithmetic only. No firmware is run.",
+  "legacy": {
+    "sha256": "845de2414ef91cffad2a3996beadda5f6d2b33975b2c2eb2c7a38733f94ab10d",
+    "bytes": 59904,
+    "end_exclusive": "0xea00",
+    "vram_info": "0xd89c",
+    "umc_info": "0xe4aa",
+    "profiles": [
+      {
+        "index": 0,
+        "base": "0xd8b4",
+        "mask_at": "0xd8b8",
+        "mask": "0xffffffff",
+        "count": 32,
+        "width": 128,
+        "MiB": 16384
+      },
+      {
+        "index": 1,
+        "base": "0xd8d5",
+        "mask_at": "0xd8d9",
+        "mask": "0xffffffff",
+        "count": 32,
+        "width": 128,
+        "MiB": 16384
+      },
+      {
+        "index": 2,
+        "base": "0xd906",
+        "mask_at": "0xd90a",
+        "mask": "0xffffffff",
+        "count": 32,
+        "width": 128,
+        "MiB": 16384
+      }
+    ],
+    "clock_patch": "0xd98e",
+    "dram_data_remap_offset": 0
+  },
+  "absent_ucode": {
+    "start": "0x48000",
+    "length": 33144,
+    "end_exclusive": "0x50178",
+    "bytes_in_legacy": 0,
+    "PSP_directory": "0xcdec",
+    "PSP_directory_entries": 24,
+    "entries_outside_legacy": 21,
+    "corresponding_type": "0x11",
+    "entry_bytes": 33280
+  },
+  "atom": {
+    "command_slots": 81,
+    "populated": 45,
+    "reachable_instructions": 2838,
+    "explicit_VRAM_Info": [
+      {
+        "cmd": 62,
+        "instruction": "0xafcb"
+      },
+      {
+        "cmd": 63,
+        "instruction": "0xab59"
+      }
+    ],
+    "explicit_UMC_Info": [],
+    "selected_tables": {
+      "0": {
+        "start": "0x9274",
+        "calls": [
+          13,
+          21,
+          24,
+          26,
+          61
+        ],
+        "rom_operand_instructions": []
+      },
+      "11": {
+        "start": "0x988a",
+        "calls": [
+          16,
+          63,
+          64
+        ],
+        "rom_operand_instructions": []
+      },
+      "14": {
+        "start": "0x9e3e",
+        "calls": [
+          62
+        ],
+        "rom_operand_instructions": [
+          "9e46 mov ps[0x0].0:4 rom[0x0].0:4"
+        ]
+      },
+      "18": {
+        "start": "0x9e4c",
+        "calls": [],
+        "rom_operand_instructions": [
+          "9e66 mov ws[0x46].0:2 rom[0x0].0:2",
+          "9e82 mov ws[0x40].0:4 rom[0x0].0:4",
+          "9ed7 mov ws[0x40].0:4 rom[0x0].0:4",
+          "9efb mov reg[0x1].0:4 rom[0x0].0:4",
+          "9f1c mov reg[0x1].0:4 rom[0x0].0:4"
+        ]
+      },
+      "62": {
+        "start": "0xafc2",
+        "calls": [],
+        "rom_operand_instructions": [
+          "afe2 add ws[0x42].0:2 rom[0x14].0:2"
+        ]
+      },
+      "63": {
+        "start": "0xab50",
+        "calls": [
+          18
+        ],
+        "rom_operand_instructions": [
+          "ab5b add ws[0x42].0:2 rom[0x6].0:2",
+          "abdc mov ws[0x2].0:4 rom[0x0].0:4",
+          "abf8 mul ps[0x0].0:4 rom[0x4].0:4",
+          "ac23 mov ws[0x40].0:4 rom[0x4].0:4",
+          "ac44 mov reg[0x1].0:4 rom[0x4].0:4",
+          "ac75 mov ws[0x40].0:4 rom[0x4].0:4"
+        ]
+      },
+      "64": {
+        "start": "0xaca4",
+        "calls": [],
+        "rom_operand_instructions": []
+      }
+    }
+  },
+  "driver": {
+    "source_sha256": {
+      "amdgpu/umc_v6_1.c": "79a037f0d696dbfa1ebe01e3dda58f5cc2842299708a67586d56fdddd666de42",
+      "amdgpu/df_v3_6.c": "8a8c32a9cc287a638d22a75d828390d4e508c712da6184aadec8cbec7c70693b",
+      "include/asic_reg/df/df_3_6_sh_mask.h": "a47beb0a693b43e6550676ece145da23b9ae93e4ff504df72e4aa63e5d3e5f8b"
+    },
+    "channels_by_umc": [
+      [
+        2,
+        18,
+        11,
+        27
+      ],
+      [
+        4,
+        20,
+        13,
+        29
+      ],
+      [
+        1,
+        17,
+        8,
+        24
+      ],
+      [
+        7,
+        23,
+        14,
+        30
+      ],
+      [
+        10,
+        26,
+        3,
+        19
+      ],
+      [
+        12,
+        28,
+        5,
+        21
+      ],
+      [
+        9,
+        25,
+        0,
+        16
+      ],
+      [
+        15,
+        31,
+        6,
+        22
+      ]
+    ],
+    "logical_20": {
+      "UMC": 1,
+      "instance": 1,
+      "array_index": 5,
+      "ras_bit": 20,
+      "VBIOS_bit": null
+    },
+    "DF_code_to_driver_return": [
+      1,
+      2,
+      0,
+      4,
+      0,
+      8,
+      0,
+      16,
+      32,
+      0,
+      0,
+      0,
+      2,
+      4,
+      8,
+      1
+    ],
+    "DF_out_of_range_fallback_codes": [
+      15
+    ],
+    "DF_zero_return": "No channel count decoded",
+    "supported_31_in_decoder": false
+  },
+  "illustrative_arithmetic": {
+    "assumption": "Same equal 256-byte striping as RAS. The alternative dense 31-way example is illustrative, not a hardware observation.",
+    "MiB_still_targeting_missing_channel_in_15_5_GiB": 496,
+    "channel0_local_offset": "0x100",
+    "existing_address": "0x2000",
+    "existing_page": 2,
+    "hypothetical_dense_address": "0x1f00",
+    "hypothetical_dense_page": 1
+  }
+}

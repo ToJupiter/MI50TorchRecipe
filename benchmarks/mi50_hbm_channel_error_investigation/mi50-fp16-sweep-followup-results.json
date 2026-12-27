@@ -1,0 +1,659 @@
+{
+  "method": "FP16 PyTorch torch.mm with out buffer; 1.5s warmup and approximately 7s measured per size, batching launches and synchronizing each batch; 2*N^3 FLOPs per multiply; large sizes followed by descending order, with cooldown below 50 C between tests. Throughput includes Python launch and synchronization overhead. GPU busy and hwmon are approximate 0.5-second samples; brief peaks may be missed.",
+  "thermal_stop_c": 85,
+  "stopped_early": false,
+  "telemetry_error": null,
+  "error": null,
+  "results": [
+    {
+      "pass": "completion",
+      "size": 12288,
+      "iterations": 33,
+      "elapsed_s": 7.056,
+      "mean_ms": 213.8075,
+      "tflops": 17.356,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1323.43,
+          "min": 1300.0,
+          "max": 1343.0
+        },
+        "power_w": {
+          "mean": 189.93,
+          "min": 183.0,
+          "max": 197.0
+        },
+        "junction_c": {
+          "mean": 71.43,
+          "min": 69.0,
+          "max": 74.0
+        },
+        "memory_c": {
+          "mean": 48.21,
+          "min": 45.0,
+          "max": 50.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1323.43,
+          "min": 1300.0,
+          "max": 1343.0
+        },
+        "power_w": {
+          "mean": 189.93,
+          "min": 183.0,
+          "max": 197.0
+        },
+        "junction_c": {
+          "mean": 71.43,
+          "min": 69.0,
+          "max": 74.0
+        },
+        "memory_c": {
+          "mean": 48.21,
+          "min": 45.0,
+          "max": 50.0
+        }
+      }
+    },
+    {
+      "pass": "completion",
+      "size": 16384,
+      "iterations": 14,
+      "elapsed_s": 7.141,
+      "mean_ms": 510.0625,
+      "tflops": 17.245,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1310.64,
+          "min": 1291.0,
+          "max": 1336.0
+        },
+        "power_w": {
+          "mean": 189.21,
+          "min": 185.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 75.43,
+          "min": 73.0,
+          "max": 77.0
+        },
+        "memory_c": {
+          "mean": 51.93,
+          "min": 50.0,
+          "max": 54.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1310.64,
+          "min": 1291.0,
+          "max": 1336.0
+        },
+        "power_w": {
+          "mean": 189.21,
+          "min": 185.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 75.43,
+          "min": 73.0,
+          "max": 77.0
+        },
+        "memory_c": {
+          "mean": 51.93,
+          "min": 50.0,
+          "max": 54.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 16384,
+      "iterations": 14,
+      "elapsed_s": 7.162,
+      "mean_ms": 511.598,
+      "tflops": 17.193,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 15,
+        "busy_percent": {
+          "mean": 99.93,
+          "min": 99.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1311.67,
+          "min": 1286.0,
+          "max": 1373.0
+        },
+        "power_w": {
+          "mean": 189.67,
+          "min": 183.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 77.6,
+          "min": 76.0,
+          "max": 79.0
+        },
+        "memory_c": {
+          "mean": 55.13,
+          "min": 53.0,
+          "max": 56.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 15,
+        "busy_percent": {
+          "mean": 99.93,
+          "min": 99.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1311.67,
+          "min": 1286.0,
+          "max": 1373.0
+        },
+        "power_w": {
+          "mean": 189.67,
+          "min": 183.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 77.6,
+          "min": 76.0,
+          "max": 79.0
+        },
+        "memory_c": {
+          "mean": 55.13,
+          "min": 53.0,
+          "max": 56.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 12288,
+      "iterations": 33,
+      "elapsed_s": 7.122,
+      "mean_ms": 215.824,
+      "tflops": 17.194,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1311.57,
+          "min": 1288.0,
+          "max": 1333.0
+        },
+        "power_w": {
+          "mean": 188.93,
+          "min": 185.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 79.71,
+          "min": 79.0,
+          "max": 81.0
+        },
+        "memory_c": {
+          "mean": 56.57,
+          "min": 55.0,
+          "max": 58.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 100.0,
+          "min": 100.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1311.57,
+          "min": 1288.0,
+          "max": 1333.0
+        },
+        "power_w": {
+          "mean": 188.93,
+          "min": 185.0,
+          "max": 196.0
+        },
+        "junction_c": {
+          "mean": 79.71,
+          "min": 79.0,
+          "max": 81.0
+        },
+        "memory_c": {
+          "mean": 56.57,
+          "min": 55.0,
+          "max": 58.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 8192,
+      "iterations": 104,
+      "elapsed_s": 7.014,
+      "mean_ms": 67.4379,
+      "tflops": 16.304,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.71,
+          "min": 99.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1362.79,
+          "min": 1326.0,
+          "max": 1406.0
+        },
+        "power_w": {
+          "mean": 189.21,
+          "min": 184.0,
+          "max": 195.0
+        },
+        "junction_c": {
+          "mean": 81.0,
+          "min": 79.0,
+          "max": 82.0
+        },
+        "memory_c": {
+          "mean": 56.07,
+          "min": 55.0,
+          "max": 57.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.71,
+          "min": 99.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1362.79,
+          "min": 1326.0,
+          "max": 1406.0
+        },
+        "power_w": {
+          "mean": 189.21,
+          "min": 184.0,
+          "max": 195.0
+        },
+        "junction_c": {
+          "mean": 81.0,
+          "min": 79.0,
+          "max": 82.0
+        },
+        "memory_c": {
+          "mean": 56.07,
+          "min": 55.0,
+          "max": 57.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 6144,
+      "iterations": 150,
+      "elapsed_s": 7.021,
+      "mean_ms": 46.8086,
+      "tflops": 9.91,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.36,
+          "min": 97.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1309.43,
+          "min": 1284.0,
+          "max": 1374.0
+        },
+        "power_w": {
+          "mean": 187.14,
+          "min": 158.0,
+          "max": 209.0
+        },
+        "junction_c": {
+          "mean": 82.07,
+          "min": 81.0,
+          "max": 83.0
+        },
+        "memory_c": {
+          "mean": 55.36,
+          "min": 54.0,
+          "max": 57.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.36,
+          "min": 97.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1309.43,
+          "min": 1284.0,
+          "max": 1374.0
+        },
+        "power_w": {
+          "mean": 187.14,
+          "min": 158.0,
+          "max": 209.0
+        },
+        "junction_c": {
+          "mean": 82.07,
+          "min": 81.0,
+          "max": 83.0
+        },
+        "memory_c": {
+          "mean": 55.36,
+          "min": 54.0,
+          "max": 57.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 4096,
+      "iterations": 504,
+      "elapsed_s": 7.027,
+      "mean_ms": 13.9426,
+      "tflops": 9.857,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.07,
+          "min": 95.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1324.29,
+          "min": 1298.0,
+          "max": 1374.0
+        },
+        "power_w": {
+          "mean": 191.21,
+          "min": 180.0,
+          "max": 197.0
+        },
+        "junction_c": {
+          "mean": 82.5,
+          "min": 81.0,
+          "max": 84.0
+        },
+        "memory_c": {
+          "mean": 55.14,
+          "min": 54.0,
+          "max": 56.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 99.07,
+          "min": 95.0,
+          "max": 100.0
+        },
+        "sclk_mhz": {
+          "mean": 1324.29,
+          "min": 1298.0,
+          "max": 1374.0
+        },
+        "power_w": {
+          "mean": 191.21,
+          "min": 180.0,
+          "max": 197.0
+        },
+        "junction_c": {
+          "mean": 82.5,
+          "min": 81.0,
+          "max": 84.0
+        },
+        "memory_c": {
+          "mean": 55.14,
+          "min": 54.0,
+          "max": 56.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 2048,
+      "iterations": 3864,
+      "elapsed_s": 7.012,
+      "mean_ms": 1.8147,
+      "tflops": 9.467,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.86,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1359.86,
+          "min": 1324.0,
+          "max": 1391.0
+        },
+        "power_w": {
+          "mean": 190.93,
+          "min": 178.0,
+          "max": 201.0
+        },
+        "junction_c": {
+          "mean": 82.64,
+          "min": 81.0,
+          "max": 84.0
+        },
+        "memory_c": {
+          "mean": 55.0,
+          "min": 54.0,
+          "max": 56.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.86,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1359.86,
+          "min": 1324.0,
+          "max": 1391.0
+        },
+        "power_w": {
+          "mean": 190.93,
+          "min": 178.0,
+          "max": 201.0
+        },
+        "junction_c": {
+          "mean": 82.64,
+          "min": 81.0,
+          "max": 84.0
+        },
+        "memory_c": {
+          "mean": 55.0,
+          "min": 54.0,
+          "max": 56.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 1024,
+      "iterations": 32416,
+      "elapsed_s": 7.006,
+      "mean_ms": 0.2161,
+      "tflops": 9.937,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.86,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1679.57,
+          "min": 1677.0,
+          "max": 1682.0
+        },
+        "power_w": {
+          "mean": 169.93,
+          "min": 165.0,
+          "max": 174.0
+        },
+        "junction_c": {
+          "mean": 78.71,
+          "min": 77.0,
+          "max": 80.0
+        },
+        "memory_c": {
+          "mean": 53.86,
+          "min": 53.0,
+          "max": 55.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.86,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1679.57,
+          "min": 1677.0,
+          "max": 1682.0
+        },
+        "power_w": {
+          "mean": 169.93,
+          "min": 165.0,
+          "max": 174.0
+        },
+        "junction_c": {
+          "mean": 78.71,
+          "min": 77.0,
+          "max": 80.0
+        },
+        "memory_c": {
+          "mean": 53.86,
+          "min": 53.0,
+          "max": 55.0
+        }
+      }
+    },
+    {
+      "pass": "descending",
+      "size": 512,
+      "iterations": 118272,
+      "elapsed_s": 7.002,
+      "mean_ms": 0.0592,
+      "tflops": 4.534,
+      "finite_sample": true,
+      "telemetry_all": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.93,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1671.5,
+          "min": 1670.0,
+          "max": 1675.0
+        },
+        "power_w": {
+          "mean": 175.93,
+          "min": 174.0,
+          "max": 178.0
+        },
+        "junction_c": {
+          "mean": 79.5,
+          "min": 78.0,
+          "max": 80.0
+        },
+        "memory_c": {
+          "mean": 53.0,
+          "min": 52.0,
+          "max": 54.0
+        }
+      },
+      "telemetry_busy_ge_90": {
+        "samples": 14,
+        "busy_percent": {
+          "mean": 98.93,
+          "min": 98.0,
+          "max": 99.0
+        },
+        "sclk_mhz": {
+          "mean": 1671.5,
+          "min": 1670.0,
+          "max": 1675.0
+        },
+        "power_w": {
+          "mean": 175.93,
+          "min": 174.0,
+          "max": 178.0
+        },
+        "junction_c": {
+          "mean": 79.5,
+          "min": 78.0,
+          "max": 80.0
+        },
+        "memory_c": {
+          "mean": 53.0,
+          "min": 52.0,
+          "max": 54.0
+        }
+      }
+    }
+  ]
+}
