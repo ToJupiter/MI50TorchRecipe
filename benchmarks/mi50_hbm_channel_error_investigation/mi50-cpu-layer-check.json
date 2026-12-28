@@ -1,0 +1,70 @@
+{
+  "scope": "CPU only. No GPU kernel or memory mapping is inferred.",
+  "torch": "2.10.0+rocm7.0",
+  "checkpoint_sha256": "dda5ad5495710466f7e5c5a2dff395223893ef68a17d57d88e7ea7dfbb9d08e1",
+  "scene": "delivery_area_1l",
+  "layer": "fnet.backbone.stages_1.blocks.0.mlp.0",
+  "full_output_shape": [
+    1,
+    1,
+    384,
+    1248
+  ],
+  "full_finite": true,
+  "views": [
+    {
+      "view": "left",
+      "x_bytes": 2396160,
+      "w_bytes": 51200,
+      "y_bytes": 4792320,
+      "output_count": 1198080,
+      "bias": false,
+      "flops_excluding_bias": 191692800,
+      "finite": true,
+      "repeated_cpu_matches": true,
+      "max_abs_vs_float64": 4.0334485845505696e-05,
+      "mean_abs_vs_float64": 8.828421372083592e-07,
+      "check_ops": [
+        {
+          "op": "aten.isfinite.default",
+          "result_bytes": 1198080
+        },
+        {
+          "op": "aten.all.default",
+          "result_bytes": 1
+        },
+        {
+          "op": "aten.item.default",
+          "result_bytes": 0
+        }
+      ]
+    },
+    {
+      "view": "right",
+      "x_bytes": 2396160,
+      "w_bytes": 51200,
+      "y_bytes": 4792320,
+      "output_count": 1198080,
+      "bias": false,
+      "flops_excluding_bias": 191692800,
+      "finite": true,
+      "repeated_cpu_matches": true,
+      "max_abs_vs_float64": 4.4982361714573926e-05,
+      "mean_abs_vs_float64": 8.777420118170171e-07,
+      "check_ops": [
+        {
+          "op": "aten.isfinite.default",
+          "result_bytes": 1198080
+        },
+        {
+          "op": "aten.all.default",
+          "result_bytes": 1
+        },
+        {
+          "op": "aten.item.default",
+          "result_bytes": 0
+        }
+      ]
+    }
+  ]
+}

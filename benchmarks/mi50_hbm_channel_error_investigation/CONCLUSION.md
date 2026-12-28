@@ -1,4 +1,8 @@
-# MI50 stereo results and conclusion
+# Earlier performance conclusion
+
+**Update — 28 December 2026.** [Protected GNOME login and stereo validation passed on separate boots](RECOVERY.md). Keep the MI50 idle on the stock driver. The following text records the earlier investigation.
+
+## Historical findings
 
 The latest measured runs show that this 16 GiB `gfx906` Radeon Pro VII/MI50 is a capable single-image stereo inference card for compact models. It ran the released, pretrained LAS2-S model and completed the full 27-scene ETH3D training-split evaluation in FP32 and mixed FP16. Its measured 384×1248 forward latency was 24.7 ms in FP32 and 24.9 ms in mixed precision, about 40 pairs/second for the network forward pass. The accuracy stayed effectively unchanged between the two modes: mean scene EPE was 0.3220 px in FP32 and 0.3222 px in mixed precision; mean scene Bad-1 was 3.3437% and 3.3413%, respectively. This agrees with the LAS2-S paper’s rounded ETH3D report of 0.32 EPE and 3.34% Bad-1.
 

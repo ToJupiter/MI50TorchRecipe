@@ -1,0 +1,164 @@
+{
+  "scope": "Read-only measurements, prior logs, local FindDb candidate times and CPU-only tests. No new physical GPU workload.",
+  "historical_boot_counters": {
+    "ue": 4,
+    "ce": 198,
+    "de": 0
+  },
+  "incidents": [
+    {
+      "utc": "2026-12-27T03:43:35+00:00",
+      "umc": 1,
+      "channel": 20,
+      "channel_instance": 1,
+      "channel_address": "0x1e8f0200",
+      "nps_tag": 0,
+      "translated_address": "0x3d1e05400",
+      "offset_in_page": "0x400",
+      "page": "0x003d1e05",
+      "journal": {
+        "poison_utc": "2026-12-27T03:43:35.137395+00:00",
+        "consumer_client_id": 13,
+        "one_page_saved_utc": "2026-12-27T03:43:35.178817+00:00",
+        "reset_success_utc": "2026-12-27T03:43:37.876797+00:00"
+      },
+      "first_shader_report": "2026-12-27T03:43:35.136797+00:00 sq_intr: error, se 3, data 0x0, sh 0, priv 0, wave_id 0, simd_id 2, cu_id 2, err_type 0",
+      "pfn_mod_32": 5,
+      "offset_in_128KiB": "0x5400",
+      "vram_mib": 15646.0205078125
+    },
+    {
+      "utc": "2026-12-27T03:44:02+00:00",
+      "umc": 1,
+      "channel": 20,
+      "channel_instance": 1,
+      "channel_address": "0x1e851240",
+      "nps_tag": 0,
+      "translated_address": "0x3d0a25440",
+      "offset_in_page": "0x440",
+      "page": "0x003d0a25",
+      "journal": {
+        "poison_utc": "2026-12-27T03:44:02.462335+00:00",
+        "consumer_client_id": 13,
+        "one_page_saved_utc": "2026-12-27T03:44:02.510803+00:00",
+        "reset_success_utc": "2026-12-27T03:44:05.204795+00:00"
+      },
+      "first_shader_report": "2026-12-27T03:44:02.461910+00:00 sq_intr: error, se 3, data 0x0, sh 0, priv 0, wave_id 0, simd_id 1, cu_id 15, err_type 0",
+      "pfn_mod_32": 5,
+      "offset_in_128KiB": "0x5440",
+      "vram_mib": 15626.145568847656
+    },
+    {
+      "utc": "2026-12-27T07:11:41+00:00",
+      "umc": 1,
+      "channel": 20,
+      "channel_instance": 1,
+      "channel_address": "0x1e8f2200",
+      "nps_tag": 0,
+      "translated_address": "0x3d1e45400",
+      "offset_in_page": "0x400",
+      "page": "0x003d1e45",
+      "journal": {
+        "poison_utc": "2026-12-27T07:11:41.106357+00:00",
+        "consumer_client_id": 13,
+        "one_page_saved_utc": "2026-12-27T07:11:41.156801+00:00",
+        "reset_success_utc": "2026-12-27T07:11:43.852803+00:00"
+      },
+      "first_shader_report": "2026-12-27T07:11:41.105808+00:00 sq_intr: error, se 3, data 0x0, sh 0, priv 0, wave_id 1, simd_id 0, cu_id 4, err_type 0",
+      "pfn_mod_32": 5,
+      "offset_in_128KiB": "0x5400",
+      "vram_mib": 15646.2705078125
+    },
+    {
+      "utc": "2026-12-27T09:50:56+00:00",
+      "umc": 1,
+      "channel": 20,
+      "channel_instance": 1,
+      "channel_address": "0x1e8f4200",
+      "nps_tag": 0,
+      "translated_address": "0x3d1e85400",
+      "offset_in_page": "0x400",
+      "page": "0x003d1e85",
+      "journal": {
+        "poison_utc": "2026-12-27T09:50:56.901334+00:00",
+        "consumer_client_id": 12,
+        "one_page_saved_utc": "2026-12-27T09:50:56.953817+00:00",
+        "reset_success_utc": "2026-12-27T09:50:59.653815+00:00"
+      },
+      "first_shader_report": "2026-12-27T09:50:56.900813+00:00 sq_intr: error, se 2, data 0x0, sh 0, priv 0, wave_id 1, simd_id 1, cu_id 6, err_type 0",
+      "pfn_mod_32": 5,
+      "offset_in_128KiB": "0x5400",
+      "vram_mib": 15646.5205078125
+    }
+  ],
+  "prior_model": {
+    "total_timed_frames": 2735,
+    "same_fp32_nchw_shape_frames": 199,
+    "completed_partial_conv_calls": 38799
+  },
+  "guarded": {
+    "start_utc": "2026-12-27T09:50:54.900459+00:00",
+    "time_to_report_s": 2.000354,
+    "completed_partial_conv_calls": 45041,
+    "n_samples": 8,
+    "ranges": {
+      "watts": [
+        78.0,
+        95.0
+      ],
+      "junction_c": [
+        48.0,
+        52.0
+      ],
+      "memory_c": [
+        40.0,
+        41.0
+      ],
+      "mhz": [
+        1567.0,
+        1637.0
+      ]
+    }
+  },
+  "finddb_ms_candidates_only": {
+    "10-96-312-3x3-10-96-312-1-1x1-1x1-1x1-0-NCHW-FP32-F": {
+      "ConvBinWinogradRxSf2x3g1": 0.0303544,
+      "ConvBinWinogradRxSf3x2": 0.0389029,
+      "GemmFwdRest": 0.109097,
+      "ConvDirectNaiveConvFwd": 3.26423
+    },
+    "80-48-156-1x1-160-48-156-1-0x0-1x1-1x1-0-NCHW-FP32-F": {
+      "ConvBinWinogradRxS": 0.0955468,
+      "ConvBinWinogradRxSf2x3g1": 0.0973944,
+      "ConvBinWinogradRxSf3x2": 0.0711086,
+      "GemmFwd1x1_0_1": 0.0631771,
+      "ConvDirectNaiveConvFwd": 1.63548
+    }
+  },
+  "lab_build": {
+    "running_srcversion": "49C10FFF38C2D15B6F1755E",
+    "combined_candidate_srcversion": "9E7D2B974309C4B54B500FA",
+    "vermagic": "6.8.0-146-generic SMP preempt mod_unload modversions",
+    "signed": false,
+    "loaded": false,
+    "warning": "Compiler name mismatch (both report GCC 13.3.0). No BTF because vmlinux unavailable.",
+    "hashes": {
+      "amdgpu_ras.c": "5954119557c2e47dc756d4e63abedee649962ab2bef1f58ae4dcfc7e36664a36",
+      "gmc_v9_0.c": "ecb55032f093a05a527e8f4dbb045ede125add2bfe0c5a2c47dc73154d26aed3",
+      "amdgpu_vram_mgr.c": "55a2e5ce7728e4216adb26c8061e0b38cf23e0673f12c56ed1cee7018c1ff252"
+    },
+    "matching_public_vram_mgr": true
+  },
+  "memtest_vulkan": {
+    "tag": "v0.5.0",
+    "archive_sha256": "0e058c28b9d0d6eb04f5edeebce73e8106f88c4ea307d46e98c715da61117d52",
+    "executable_sha256": "eb9d518170e43700e97abc5df4f14d3bfc31c79366ea0c311fd5581192664760",
+    "sandbox": "CPU llvmpipe with private /dev and no GPU nodes or networking. Explicit device 1, 536870912 bytes and a 6 second timeout.",
+    "timeout_exit": 124,
+    "stdout": [
+      "Standard 5-minute test of 1: Bus=0x00:00 DevId=0x0000   45GB llvmpipe (LLVM 20.1.2, 256 bits)",
+      "      1 iteration. Passed  0.0578 seconds  written:    0.2GB  10.8GB/sec        checked:    0.5GB  14.5GB/sec",
+      "     19 iteration. Passed  1.0573 seconds  written:    4.5GB  10.0GB/sec        checked:    9.0GB  14.8GB/sec"
+    ]
+  }
+}

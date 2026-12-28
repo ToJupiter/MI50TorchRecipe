@@ -1,5 +1,8 @@
 # AILab — Radeon Pro VII (gfx906) on ROCm 7.0.2
 
+> **MI50 memory errors?** Read the [Vega20 bad-page recovery and protected GNOME case study](benchmarks/mi50_hbm_channel_error_investigation/RECOVERY.md) before benchmarking. Avoid stress tests or boost changes on a card with uncontained ECC faults.
+
+
 A small, self-contained PyTorch lab for measuring and training on the AMD Radeon
 Pro VII / Radeon Instinct MI50 (Vega 20, `gfx906`) under a ROCm 7.0.2 stack that
 *does not officially support the card*. Everything here was validated on this

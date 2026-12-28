@@ -1,0 +1,7 @@
+First 3 PFNs reserved, range off: exact page 4 request accepted
+First 3 PFNs reserved, range on: exact page 4 request rejected (-ENOSPC)
+All 16384 exact PFNs blocked. Both exterior neighbors available. Both crossing requests blocked.
+Bounded: 10000 requests, 37501 blocks, both sides used, zero overlap
+Default: 10000 requests, 37502 blocks, both sides used, zero overlap
+Top-down: 10000 requests, 37501 blocks, both sides used, zero overlap
+PASS. Simulated metadata only. No GPU access.

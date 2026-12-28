@@ -1,0 +1,174 @@
+{
+  "log_sha256": "e8f181828486a76abe01d881644d85566e63069e9354006f3027c0ffd8e558e3",
+  "source_id": "9E7D2B974309C4B54B500FA",
+  "printed_observations_utc": [
+    "2026-12-28T13:33:47+00:00",
+    "2026-12-28T13:33:48+00:00",
+    "2026-12-28T13:33:49+00:00",
+    "2026-12-28T13:34:49+00:00"
+  ],
+  "power_cap_W": 190,
+  "DPM": "auto",
+  "verified_idle_seconds": 60,
+  "verified_gpu_workload_seconds": 0,
+  "EEPROM_matches_reference": true,
+  "EEPROM_reconstructed_bytes": 116,
+  "EEPROM": {
+    "rows": [
+      {
+        "utc": "2026-12-27T03:43:35+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f0200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e05400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e05",
+        "offset_from_start_MiB": 30.01953125,
+        "offset_from_end_after_page_MiB": 33.9765625,
+        "in_range": true
+      },
+      {
+        "utc": "2026-12-27T03:44:02+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e851240",
+        "nps_tag": 0,
+        "translated_address": "0x3d0a25440",
+        "offset_in_page": "0x440",
+        "page": "0x003d0a25",
+        "offset_from_start_MiB": 10.14453125,
+        "offset_from_end_after_page_MiB": 53.8515625,
+        "in_range": true
+      },
+      {
+        "utc": "2026-12-27T07:11:41+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f2200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e45400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e45",
+        "offset_from_start_MiB": 30.26953125,
+        "offset_from_end_after_page_MiB": 33.7265625,
+        "in_range": true
+      },
+      {
+        "utc": "2026-12-27T09:50:56+00:00",
+        "umc": 1,
+        "channel": 20,
+        "channel_instance": 1,
+        "channel_address": "0x1e8f4200",
+        "nps_tag": 0,
+        "translated_address": "0x3d1e85400",
+        "offset_in_page": "0x400",
+        "page": "0x003d1e85",
+        "offset_from_start_MiB": 30.51953125,
+        "offset_from_end_after_page_MiB": 33.4765625,
+        "in_range": true
+      }
+    ],
+    "channel_counts": {
+      "20": 4
+    },
+    "checksum": "0x9c",
+    "reconstructed_checksum_ok": true
+  },
+  "exclusion_vram_relative": [
+    "0x3d0000000",
+    "0x3d4000000"
+  ],
+  "end_exclusive": true,
+  "excluded_4k_pages": 16384,
+  "boots": [
+    {
+      "first_kernel_journal_entry_utc": "2026-12-28T13:13:00.746852+00:00",
+      "last_kernel_entry_at_review_utc": "2026-12-28T13:19:00.843382+00:00",
+      "trial_arguments": true,
+      "mi50_commit_markers": 1,
+      "mi50_matching_fault_lines": 0,
+      "contains_verify_log_times": false,
+      "selected_kernel_lines": [
+        "amdgpu 0000:03:00.0: amdgpu: MEM ECC is active.",
+        "amdgpu 0000:03:00.0: amdgpu: VRAM: 16368M 0x0000008000000000 - 0x00000083FEFFFFFF (16368M used)",
+        "amdgpu 0000:03:00.0: amdgpu: Experimental MI50 VRAM exclusion committed [0x3d0000000,0x3d4000000)",
+        "amdgpu 0000:03:00.0: amdgpu: RAS records:4 exceeds 90% of threshold:0"
+      ]
+    },
+    {
+      "first_kernel_journal_entry_utc": "2026-12-28T13:19:33.369657+00:00",
+      "last_kernel_entry_at_review_utc": "2026-12-28T13:25:59.563943+00:00",
+      "trial_arguments": false,
+      "mi50_commit_markers": 0,
+      "mi50_matching_fault_lines": 0,
+      "contains_verify_log_times": false,
+      "selected_kernel_lines": [
+        "amdgpu 0000:03:00.0: amdgpu: MEM ECC is active.",
+        "amdgpu 0000:03:00.0: amdgpu: VRAM: 16368M 0x0000008000000000 - 0x00000083FEFFFFFF (16368M used)",
+        "amdgpu 0000:03:00.0: amdgpu: RAS records:4 exceeds 90% of threshold:0"
+      ]
+    },
+    {
+      "first_kernel_journal_entry_utc": "2026-12-28T13:30:56.320702+00:00",
+      "last_kernel_entry_at_review_utc": "2026-12-28T13:35:17.720965+00:00",
+      "trial_arguments": true,
+      "mi50_commit_markers": 1,
+      "mi50_matching_fault_lines": 0,
+      "contains_verify_log_times": true,
+      "selected_kernel_lines": [
+        "amdgpu 0000:03:00.0: amdgpu: MEM ECC is active.",
+        "amdgpu 0000:03:00.0: amdgpu: VRAM: 16368M 0x0000008000000000 - 0x00000083FEFFFFFF (16368M used)",
+        "amdgpu 0000:03:00.0: amdgpu: Experimental MI50 VRAM exclusion committed [0x3d0000000,0x3d4000000)",
+        "amdgpu 0000:03:00.0: amdgpu: RAS records:4 exceeds 90% of threshold:0"
+      ]
+    },
+    {
+      "first_kernel_journal_entry_utc": "2026-12-28T13:35:46.146929+00:00",
+      "last_kernel_entry_at_review_utc": "2026-12-28T13:40:26.235168+00:00",
+      "trial_arguments": false,
+      "mi50_commit_markers": 0,
+      "mi50_matching_fault_lines": 0,
+      "contains_verify_log_times": false,
+      "selected_kernel_lines": [
+        "amdgpu 0000:03:00.0: amdgpu: MEM ECC is active.",
+        "amdgpu 0000:03:00.0: amdgpu: VRAM: 16368M 0x0000008000000000 - 0x00000083FEFFFFFF (16368M used)",
+        "amdgpu 0000:03:00.0: amdgpu: RAS records:4 exceeds 90% of threshold:0"
+      ]
+    }
+  ],
+  "post_rollback": {
+    "checked_utc": "2026-12-28T13:40:38.922440+00:00",
+    "driver_source_id": "49C10FFF38C2D15B6F1755E",
+    "power_cap_w": 190.0,
+    "dpm": "auto",
+    "powerplay_match": true,
+    "pages": {},
+    "missing_baseline_pages": [
+      "0x003d0a25",
+      "0x003d1e05",
+      "0x003d1e45",
+      "0x003d1e85"
+    ],
+    "additional_pages": [],
+    "unreserved_pages": [],
+    "telemetry": {
+      "time_utc": "2026-12-28T13:40:38Z",
+      "ce": 0,
+      "ue": 0,
+      "de": 0,
+      "reserved_pages": 0,
+      "pending_pages": 0,
+      "failed_pages": 0,
+      "gpu_busy_percent": 0,
+      "power_w": 18.0,
+      "power_cap_w": 190.0,
+      "junction_c": 34.0,
+      "memory_c": 34.0,
+      "performance_level": "auto"
+    }
+  }
+}

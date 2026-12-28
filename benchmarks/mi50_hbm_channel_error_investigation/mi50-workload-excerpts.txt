@@ -1,0 +1,100 @@
+Selected historical source fragments for review only. Do not launch the original workloads on this boot.
+
+--- TinyStereo definition ---
+class TinyStereo(nn.Module):
+    """Random-weight CNN for execution/timing only; it is not a trained stereo model."""
+    def __init__(self):
+        super().__init__()
+        self.net = nn.Sequential(nn.Conv2d(6,32,3,stride=2,padding=1), nn.ReLU(),
+                                 nn.Conv2d(32,64,3,stride=2,padding=1), nn.ReLU(),
+                                 nn.Conv2d(64,64,3,padding=1), nn.ReLU(),
+                                 nn.Conv2d(64,32,3,padding=1), nn.ReLU(),
+                                 nn.Conv2d(32,1,3,padding=1))
+    def forward(self, x): return self.net(x)
+
+
+
+--- Initial FP32 CNN test ---
+    def cnn(dtype):
+        model=TinyStereo().to(device=device,dtype=dtype).eval()
+        x=torch.randn(1,6,384,768,device=device,dtype=dtype)
+        torch.cuda.reset_peak_memory_stats(device)
+        with torch.inference_mode():
+            y=model(x); assert y.shape==(1,1,96,192) and torch.isfinite(y).all().item()
+            t=timed(lambda:model(x),device,args.warmup,args.iterations)
+        return {'input_shape':list(x.shape),'output_shape':list(y.shape),'dtype':str(dtype),
+                'parameters':sum(p.numel() for p in model.parameters()),
+                'peak_allocated_bytes_process':torch.cuda.max_memory_allocated(device),
+                'fps':1000/t['median_ms'],**t}
+    run('tiny_untrained_stereo_cnn_fp16',lambda:cnn(torch.float16))
+    run('tiny_untrained_stereo_cnn_fp32',lambda:cnn(torch.float32))
+
+--- Guarded test inner loop ---
+    end=time.monotonic()+3600
+    cycle=0;total=0
+    with torch.inference_mode():
+        while time.monotonic()<end and not flag.exists():
+            for tag,(name,base,x) in captured.items():
+                for mode in ['fp32_nchw','amp_nchw','fp32_channels_last','amp_channels_last']:
+                    if flag.exists() or time.monotonic()>=end:break
+                    amp=mode.startswith('amp');last=mode.endswith('channels_last');conv=copy.deepcopy(base)
+                    inp=x.contiguous(memory_format=torch.channels_last if last else torch.contiguous_format)
+                    if last:conv=conv.to(memory_format=torch.channels_last)
+                    print('START',tag,mode,flush=True);t=time.monotonic();count=0
+                    while time.monotonic()-t<2 and time.monotonic()<end and not flag.exists():
+                        with torch.amp.autocast('cuda',enabled=amp,dtype=torch.float16):out=conv(inp)
+                        torch.cuda.synchronize();count+=1
+                    if not torch.isfinite(out).all().item():raise RuntimeError('nonfinite output')
+                    total+=count;print('DONE',tag,mode,'calls',count,'seconds',round(time.monotonic()-t,3),flush=True)
+                if flag.exists() or time.monotonic()>=end:break
+            cycle+=1
+    print('COMPLETE','cycles',cycle,'calls',total,'stop_flag',flag.exists(),flush=True)
+
+--- Isolated convolution measurement ---
+    # Convolution shape and data are taken from the real LAS2 forward above.
+    for tag,(module_name,module,x) in captured.items():
+        for mode in ('fp32_nchw','amp_nchw','fp32_channels_last','amp_channels_last'):
+            ensure(); cool(); ensure()
+            amp=mode.startswith('amp');nhwc=mode.endswith('channels_last')
+            conv=copy.deepcopy(module)
+            if nhwc:conv=conv.to(memory_format=torch.channels_last);inp=x.contiguous(memory_format=torch.channels_last)
+            else:inp=x.contiguous()
+            with torch.inference_mode():
+                ref=module(x.contiguous()).float();torch.cuda.synchronize()
+                def calc():
+                    with torch.amp.autocast('cuda',enabled=amp,dtype=torch.float16):return conv(inp)
+                state['phase']=f'conv_{tag}_{mode}_warmup'
+                for _ in range(5):ensure();v=calc()
+                torch.cuda.synchronize();label=f'conv_{tag}_{mode}';state['phase']=label
+                t0=time.monotonic();count=0
+                while time.monotonic()-t0<1.5 and not alarm.is_set():
+                    v=calc();torch.cuda.synchronize();count+=1
+                elapsed=time.monotonic()-t0
+                diff=(v.float()-ref).abs();finite=bool(torch.isfinite(v).all().item())
+                row={'tag':tag,'module':module_name,'mode':mode,'input_shape':list(x.shape),'weight_shape':list(module.weight.shape),'stride':list(module.stride),'padding':list(module.padding),'groups':module.groups,'calls':count,'mean_ms':elapsed*1000/count if count else None,'mae_vs_fp32':diff.mean().item(),'max_abs_vs_fp32':diff.max().item(),'finite':finite,'telemetry':stats(label)}
+                report['convolutions'].append(row);print('CONV',json.dumps(row),flush=True);checkpoint()
+                if not finite:raise RuntimeError('nonfinite convolution')
+
+--- OpenCL burn kernel ---
+static const char *src =
+"__kernel void burn(__global float *out, const int iters, const float seed) {\n"
+"  float a = (float)get_global_id(0) * 1e-7f + seed;\n"
+"  float b = a * 1.000001f;\n"
+"  float c = a + b;\n"
+"  for (int i = 0; i < iters; i++) {\n"
+"    a = fma(a, 1.0000001f, c);\n"
+"    b = fma(b, 1.0000001f, a);\n"
+"    c = fma(c, 1.0000001f, b);\n"
+"    a = fma(a, 1.0000001f, c);\n"
+"    b = fma(b, 1.0000001f, a);\n"
+"    c = fma(c, 1.0000001f, b);\n"
+"    a = fma(a, 1.0000001f, c);\n"
+"    b = fma(b, 1.0000001f, a);\n"
+"  }\n"
+"  out[get_global_id(0)] = a + b + c;\n"
+"}\n";
+
+
+--- Default work size and write-only allocation ---
+	int nthreads = argc > 3 ? atoi(argv[3]) : 122880;
+	cl_mem buf = clCreateBuffer(ctx, CL_MEM_WRITE_ONLY, (size_t)nthreads * 4, NULL, &err);

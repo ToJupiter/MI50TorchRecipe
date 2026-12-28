@@ -1,0 +1,249 @@
+Requesting sudo sha256sum -- /boot/grub/custom.cfg
+Requesting sudo stat -c %u:%g:%f -- /boot/mi50-lab146
+Requesting sudo stat -c %u:%g:%f -- /boot/mi50-lab146/trial.img
+Requesting sudo sha256sum -- /boot/mi50-lab146/trial.img
+Stock 146 files, GRUB entry and default verified.
+2026-12-28T15:12:43Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+2026-12-28T15:12:44Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+Requesting: sudo /usr/bin/sha256sum /boot/mi50-lab146/trial.img
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/name
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/ras/ras_eeprom_table
+Signature    Version  FirstOffs       Size   Checksum
+0x414D4452 0x00010000 0x00000014 0x00000074 0x0000009C
+Index  Offset ErrType Bank/CU          TimeStamp      Offs/Addr MemChl MCUMCID    RetiredPage
+    0 0x00014      ue    0x00 0x000000006B308967 0x00001E8F0200   0x14    0x01 0x0000003D1E05
+    1 0x0002C      ue    0x00 0x000000006B308982 0x00001E851240   0x14    0x01 0x0000003D0A25
+    2 0x00044      ue    0x00 0x000000006B30BA2D 0x00001E8F2200   0x14    0x01 0x0000003D1E45
+    3 0x0005C      ue    0x00 0x000000006B30DF80 0x00001E8F4200   0x14    0x01 0x0000003D1E85
+All four decoded EEPROM records match, including checksum.
+Checking 60 seconds at idle. No GPU work will be submitted.
+2026-12-28T15:12:45Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+2026-12-28T15:13:45Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+PASS: reservations and exclusion confirmed at idle only. No stability or boost claim.
+Requesting sudo cat /sys/kernel/debug/dri/1/name
+Requesting sudo cat /sys/kernel/debug/dri/1/amdgpu_vram_mm
+Live allocator confirms the 64 MiB reservation.
+Supervised run. ./MI50-stereo-retest/runs/20261228T151345.874876Z Press Ctrl+C once to request a graceful stop.
+2026-12-28T15:13:46.700+00:00 setup
+2026-12-28T15:13:56.667+00:00 strict_load
+2026-12-28T15:13:57.177+00:00 pointwise_reference_0
+2026-12-28T15:13:57.431+00:00 single_pair_fp32
+2026-12-28T15:13:58.450+00:00 capture_previously_failing_sequence
+2026-12-28T15:13:58.704+00:00 replay_partial_3x3_fp32_nchw
+2026-12-28T15:14:00.741+00:00 replay_partial_3x3_amp_nchw
+2026-12-28T15:14:02.776+00:00 replay_partial_3x3_fp32_channels_last
+2026-12-28T15:14:04.812+00:00 replay_partial_3x3_amp_channels_last
+2026-12-28T15:14:06.594+00:00 replay_pointwise_expand_fp32_nchw
+2026-12-28T15:14:08.630+00:00 replay_pointwise_expand_amp_nchw
+2026-12-28T15:14:10.666+00:00 replay_pointwise_expand_fp32_channels_last
+2026-12-28T15:14:12.703+00:00 replay_pointwise_expand_amp_channels_last
+2026-12-28T15:14:14.739+00:00 replay_downsample_3x3_fp32_nchw
+2026-12-28T15:14:16.775+00:00 replay_downsample_3x3_amp_nchw
+2026-12-28T15:14:18.812+00:00 replay_downsample_3x3_fp32_channels_last
+2026-12-28T15:14:20.848+00:00 replay_downsample_3x3_amp_channels_last
+2026-12-28T15:14:22.884+00:00 replay_depthwise_1x21_fp32_nchw
+2026-12-28T15:14:24.921+00:00 replay_depthwise_1x21_amp_nchw
+2026-12-28T15:14:26.958+00:00 replay_depthwise_1x21_fp32_channels_last
+2026-12-28T15:14:28.994+00:00 replay_depthwise_1x21_amp_channels_last
+2026-12-28T15:14:30.776+00:00 replay_stem_3x3_fp32_nchw
+2026-12-28T15:14:32.811+00:00 replay_stem_3x3_amp_nchw
+2026-12-28T15:14:34.847+00:00 replay_stem_3x3_fp32_channels_last
+2026-12-28T15:14:36.884+00:00 replay_stem_3x3_amp_channels_last
+2026-12-28T15:14:38.920+00:00 replay_stem_16_3x3_fp32_nchw
+2026-12-28T15:14:40.955+00:00 replay_stem_16_3x3_amp_nchw
+2026-12-28T15:14:42.990+00:00 replay_stem_16_3x3_fp32_channels_last
+2026-12-28T15:14:45.027+00:00 replay_stem_16_3x3_amp_channels_last
+2026-12-28T15:14:47.063+00:00 cooldown
+2026-12-28T15:14:47.572+00:00 fp32_nchw_384x768_warmup
+2026-12-28T15:14:47.827+00:00 fp32_nchw_384x768_timing
+2026-12-28T15:14:52.664+00:00 cooldown
+2026-12-28T15:14:53.174+00:00 fp32_nchw_384x1248_warmup
+2026-12-28T15:14:53.429+00:00 fp32_nchw_384x1248_timing
+2026-12-28T15:14:58.268+00:00 cooldown
+2026-12-28T15:14:58.777+00:00 fp32_nchw_512x960_warmup
+2026-12-28T15:14:59.032+00:00 fp32_nchw_512x960_timing
+2026-12-28T15:15:04.125+00:00 fp32_nchw_eth3d_delivery_area_1s
+2026-12-28T15:15:04.380+00:00 fp32_nchw_eth3d_delivery_area_3l
+2026-12-28T15:15:04.635+00:00 fp32_nchw_eth3d_electro_1l
+2026-12-28T15:15:04.890+00:00 fp32_nchw_eth3d_forest_1s
+2026-12-28T15:15:05.145+00:00 fp32_nchw_eth3d_playground_3l
+2026-12-28T15:15:05.400+00:00 fp32_nchw_eth3d_terrains_2l
+2026-12-28T15:15:05.655+00:00 cooldown
+2026-12-28T15:15:06.164+00:00 amp_nchw_384x768_warmup
+2026-12-28T15:15:06.418+00:00 amp_nchw_384x768_timing
+2026-12-28T15:15:11.511+00:00 cooldown
+2026-12-28T15:15:12.020+00:00 amp_nchw_384x1248_warmup
+2026-12-28T15:15:12.275+00:00 amp_nchw_384x1248_timing
+2026-12-28T15:15:17.114+00:00 cooldown
+2026-12-28T15:15:18.132+00:00 amp_nchw_512x960_warmup
+2026-12-28T15:15:18.387+00:00 amp_nchw_512x960_timing
+2026-12-28T15:15:23.478+00:00 amp_nchw_eth3d_delivery_area_1s
+2026-12-28T15:15:23.733+00:00 amp_nchw_eth3d_delivery_area_3s
+2026-12-28T15:15:23.987+00:00 amp_nchw_eth3d_electro_1s
+2026-12-28T15:15:24.242+00:00 amp_nchw_eth3d_forest_2s
+2026-12-28T15:15:24.497+00:00 amp_nchw_eth3d_playground_3l
+2026-12-28T15:15:24.751+00:00 amp_nchw_eth3d_terrains_2s
+2026-12-28T15:15:25.006+00:00 cooldown
+2026-12-28T15:15:25.515+00:00 fused_fp32_nchw_384x768_timing
+2026-12-28T15:15:30.608+00:00 cooldown
+2026-12-28T15:15:31.626+00:00 fused_fp32_nchw_384x1248_timing
+2026-12-28T15:15:36.718+00:00 cooldown
+2026-12-28T15:15:37.737+00:00 fused_fp32_nchw_512x960_timing
+2026-12-28T15:15:42.832+00:00 fused_fp32_nchw_eth3d_delivery_area_2s
+2026-12-28T15:15:43.087+00:00 fused_fp32_nchw_eth3d_electro_2s
+2026-12-28T15:15:43.342+00:00 fused_fp32_nchw_eth3d_playground_1s
+2026-12-28T15:15:43.596+00:00 fused_fp32_nchw_eth3d_terrace_2s
+2026-12-28T15:15:43.851+00:00 cooldown
+2026-12-28T15:15:45.633+00:00 fused_amp_nchw_384x768_timing
+2026-12-28T15:15:50.725+00:00 cooldown
+2026-12-28T15:15:51.743+00:00 fused_amp_nchw_384x1248_timing
+2026-12-28T15:15:56.835+00:00 cooldown
+2026-12-28T15:15:57.599+00:00 fused_amp_nchw_512x960_warmup
+2026-12-28T15:15:57.854+00:00 fused_amp_nchw_512x960_timing
+2026-12-28T15:16:02.949+00:00 fused_amp_nchw_eth3d_delivery_area_3s
+2026-12-28T15:16:03.204+00:00 fused_amp_nchw_eth3d_electro_3s
+2026-12-28T15:16:03.458+00:00 fused_amp_nchw_eth3d_playground_2l
+2026-12-28T15:16:03.713+00:00 fused_amp_nchw_eth3d_terrains_1l
+2026-12-28T15:16:03.967+00:00 cooldown
+2026-12-28T15:16:05.494+00:00 fp32_channels_last_384x768_warmup
+2026-12-28T15:16:07.531+00:00 fp32_channels_last_384x768_timing
+2026-12-28T15:16:12.876+00:00 cooldown
+2026-12-28T15:16:13.385+00:00 fp32_channels_last_384x1248_warmup
+2026-12-28T15:16:16.439+00:00 fp32_channels_last_384x1248_timing
+2026-12-28T15:16:21.786+00:00 cooldown
+2026-12-28T15:16:22.295+00:00 fp32_channels_last_512x960_warmup
+2026-12-28T15:16:25.095+00:00 fp32_channels_last_512x960_timing
+2026-12-28T15:16:30.950+00:00 fp32_channels_last_eth3d_delivery_area_1l
+2026-12-28T15:16:31.714+00:00 fp32_channels_last_eth3d_delivery_area_1s
+2026-12-28T15:16:32.478+00:00 fp32_channels_last_eth3d_delivery_area_2l
+2026-12-28T15:16:33.496+00:00 fp32_channels_last_eth3d_delivery_area_2s
+2026-12-28T15:16:34.006+00:00 fp32_channels_last_eth3d_delivery_area_3l
+2026-12-28T15:16:35.024+00:00 fp32_channels_last_eth3d_delivery_area_3s
+2026-12-28T15:16:35.788+00:00 fp32_channels_last_eth3d_electro_1l
+2026-12-28T15:16:36.807+00:00 fp32_channels_last_eth3d_electro_1s
+2026-12-28T15:16:37.316+00:00 fp32_channels_last_eth3d_electro_2l
+2026-12-28T15:16:38.334+00:00 fp32_channels_last_eth3d_electro_2s
+2026-12-28T15:16:39.098+00:00 fp32_channels_last_eth3d_electro_3l
+2026-12-28T15:16:39.862+00:00 fp32_channels_last_eth3d_electro_3s
+2026-12-28T15:16:40.626+00:00 fp32_channels_last_eth3d_facade_1s
+2026-12-28T15:16:41.135+00:00 fp32_channels_last_eth3d_forest_1s
+2026-12-28T15:16:41.899+00:00 fp32_channels_last_eth3d_forest_2s
+2026-12-28T15:16:42.663+00:00 fp32_channels_last_eth3d_playground_1l
+2026-12-28T15:16:43.427+00:00 fp32_channels_last_eth3d_playground_1s
+2026-12-28T15:16:44.191+00:00 fp32_channels_last_eth3d_playground_2l
+2026-12-28T15:16:45.209+00:00 fp32_channels_last_eth3d_playground_2s
+2026-12-28T15:16:45.718+00:00 fp32_channels_last_eth3d_playground_3l
+2026-12-28T15:16:46.736+00:00 fp32_channels_last_eth3d_playground_3s
+2026-12-28T15:16:47.499+00:00 fp32_channels_last_eth3d_terrace_1s
+2026-12-28T15:16:48.008+00:00 fp32_channels_last_eth3d_terrace_2s
+2026-12-28T15:16:48.772+00:00 fp32_channels_last_eth3d_terrains_1l
+2026-12-28T15:16:49.790+00:00 fp32_channels_last_eth3d_terrains_1s
+2026-12-28T15:16:50.299+00:00 fp32_channels_last_eth3d_terrains_2l
+2026-12-28T15:16:51.318+00:00 fp32_channels_last_eth3d_terrains_2s
+2026-12-28T15:16:52.081+00:00 cooldown
+2026-12-28T15:16:52.591+00:00 amp_channels_last_384x768_warmup
+2026-12-28T15:16:54.374+00:00 amp_channels_last_384x768_timing
+2026-12-28T15:16:59.465+00:00 cooldown
+2026-12-28T15:16:59.974+00:00 amp_channels_last_384x1248_warmup
+2026-12-28T15:17:02.774+00:00 amp_channels_last_384x1248_timing
+2026-12-28T15:17:08.374+00:00 cooldown
+2026-12-28T15:17:08.883+00:00 amp_channels_last_512x960_warmup
+2026-12-28T15:17:11.429+00:00 amp_channels_last_512x960_timing
+2026-12-28T15:17:17.029+00:00 amp_channels_last_eth3d_delivery_area_1l
+2026-12-28T15:17:17.793+00:00 amp_channels_last_eth3d_delivery_area_1s
+2026-12-28T15:17:18.557+00:00 amp_channels_last_eth3d_delivery_area_2l
+2026-12-28T15:17:19.321+00:00 amp_channels_last_eth3d_delivery_area_2s
+2026-12-28T15:17:19.830+00:00 amp_channels_last_eth3d_delivery_area_3l
+2026-12-28T15:17:20.594+00:00 amp_channels_last_eth3d_delivery_area_3s
+2026-12-28T15:17:21.359+00:00 amp_channels_last_eth3d_electro_1l
+2026-12-28T15:17:22.122+00:00 amp_channels_last_eth3d_electro_1s
+2026-12-28T15:17:22.631+00:00 amp_channels_last_eth3d_electro_2l
+2026-12-28T15:17:23.649+00:00 amp_channels_last_eth3d_electro_2s
+2026-12-28T15:17:24.158+00:00 amp_channels_last_eth3d_electro_3l
+2026-12-28T15:17:24.922+00:00 amp_channels_last_eth3d_electro_3s
+2026-12-28T15:17:25.431+00:00 amp_channels_last_eth3d_facade_1s
+2026-12-28T15:17:26.195+00:00 amp_channels_last_eth3d_forest_1s
+2026-12-28T15:17:26.703+00:00 amp_channels_last_eth3d_forest_2s
+2026-12-28T15:17:27.212+00:00 amp_channels_last_eth3d_playground_1l
+2026-12-28T15:17:27.977+00:00 amp_channels_last_eth3d_playground_1s
+2026-12-28T15:17:28.741+00:00 amp_channels_last_eth3d_playground_2l
+2026-12-28T15:17:29.504+00:00 amp_channels_last_eth3d_playground_2s
+2026-12-28T15:17:30.013+00:00 amp_channels_last_eth3d_playground_3l
+2026-12-28T15:17:30.777+00:00 amp_channels_last_eth3d_playground_3s
+2026-12-28T15:17:31.541+00:00 amp_channels_last_eth3d_terrace_1s
+2026-12-28T15:17:32.050+00:00 amp_channels_last_eth3d_terrace_2s
+2026-12-28T15:17:32.559+00:00 amp_channels_last_eth3d_terrains_1l
+2026-12-28T15:17:33.578+00:00 amp_channels_last_eth3d_terrains_1s
+2026-12-28T15:17:34.087+00:00 amp_channels_last_eth3d_terrains_2l
+2026-12-28T15:17:34.850+00:00 amp_channels_last_eth3d_terrains_2s
+2026-12-28T15:17:35.359+00:00 cooldown
+2026-12-28T15:17:35.868+00:00 convs_partial_3x3_fp32_nchw
+2026-12-28T15:17:37.396+00:00 cooldown
+2026-12-28T15:17:37.905+00:00 convs_partial_3x3_amp_nchw
+2026-12-28T15:17:39.434+00:00 cooldown
+2026-12-28T15:17:39.943+00:00 convs_partial_3x3_fp32_channels_last
+2026-12-28T15:17:41.470+00:00 cooldown
+2026-12-28T15:17:41.979+00:00 convs_partial_3x3_amp_channels_last
+2026-12-28T15:17:43.507+00:00 cooldown
+2026-12-28T15:17:44.016+00:00 convs_pointwise_expand_fp32_nchw
+2026-12-28T15:17:45.543+00:00 cooldown
+2026-12-28T15:17:46.052+00:00 convs_pointwise_expand_amp_nchw
+2026-12-28T15:17:47.579+00:00 cooldown
+2026-12-28T15:17:48.088+00:00 convs_pointwise_expand_fp32_channels_last
+2026-12-28T15:17:49.615+00:00 cooldown
+2026-12-28T15:17:50.124+00:00 convs_pointwise_expand_amp_channels_last
+2026-12-28T15:17:51.652+00:00 cooldown
+2026-12-28T15:17:52.161+00:00 convs_downsample_3x3_fp32_nchw
+2026-12-28T15:17:53.689+00:00 cooldown
+2026-12-28T15:17:54.198+00:00 convs_downsample_3x3_amp_nchw
+2026-12-28T15:17:55.725+00:00 cooldown
+2026-12-28T15:17:55.979+00:00 convs_downsample_3x3_fp32_channels_last
+2026-12-28T15:17:57.762+00:00 cooldown
+2026-12-28T15:17:58.271+00:00 convs_downsample_3x3_amp_channels_last
+2026-12-28T15:18:00.054+00:00 cooldown
+2026-12-28T15:18:00.563+00:00 convs_depthwise_1x21_fp32_nchw
+2026-12-28T15:18:02.091+00:00 cooldown
+2026-12-28T15:18:02.600+00:00 convs_depthwise_1x21_amp_nchw
+2026-12-28T15:18:04.127+00:00 cooldown
+2026-12-28T15:18:04.636+00:00 convs_depthwise_1x21_fp32_channels_last
+2026-12-28T15:18:06.163+00:00 cooldown
+2026-12-28T15:18:06.673+00:00 convs_depthwise_1x21_amp_channels_last
+2026-12-28T15:18:08.200+00:00 cooldown
+2026-12-28T15:18:08.710+00:00 convs_stem_3x3_fp32_nchw
+2026-12-28T15:18:10.237+00:00 cooldown
+2026-12-28T15:18:10.746+00:00 convs_stem_3x3_amp_nchw
+2026-12-28T15:18:12.275+00:00 cooldown
+2026-12-28T15:18:12.784+00:00 convs_stem_3x3_fp32_channels_last
+2026-12-28T15:18:14.311+00:00 cooldown
+2026-12-28T15:18:14.820+00:00 convs_stem_3x3_amp_channels_last
+2026-12-28T15:18:16.347+00:00 cooldown
+2026-12-28T15:18:16.856+00:00 convs_stem_16_3x3_fp32_nchw
+2026-12-28T15:18:18.384+00:00 cooldown
+2026-12-28T15:18:18.638+00:00 convs_stem_16_3x3_amp_nchw
+2026-12-28T15:18:20.166+00:00 cooldown
+2026-12-28T15:18:20.675+00:00 convs_stem_16_3x3_fp32_channels_last
+2026-12-28T15:18:22.202+00:00 cooldown
+2026-12-28T15:18:22.711+00:00 convs_stem_16_3x3_amp_channels_last
+2026-12-28T15:18:24.238+00:00 cost_volume_conv3d_fp16
+2026-12-28T15:18:24.493+00:00 cnn_training_step_fp32
+2026-12-28T15:18:25.256+00:00 cooldown
+2026-12-28T15:18:25.765+00:00 soak_fp32_384x1248
+2026-12-28T15:20:25.697+00:00 finished
+2026-12-28T15:20:28Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+2026-12-28T15:20:30Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+Requesting sudo cat /sys/kernel/debug/dri/1/name
+Requesting sudo cat /sys/kernel/debug/dri/1/amdgpu_vram_mm
+Live allocator confirms the 64 MiB reservation.
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/name
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/ras/ras_eeprom_table
+Signature    Version  FirstOffs       Size   Checksum
+0x414D4452 0x00010000 0x00000014 0x00000074 0x0000009C
+Index  Offset ErrType Bank/CU          TimeStamp      Offs/Addr MemChl MCUMCID    RetiredPage
+    0 0x00014      ue    0x00 0x000000006B308967 0x00001E8F0200   0x14    0x01 0x0000003D1E05
+    1 0x0002C      ue    0x00 0x000000006B308982 0x00001E851240   0x14    0x01 0x0000003D0A25
+    2 0x00044      ue    0x00 0x000000006B30BA2D 0x00001E8F2200   0x14    0x01 0x0000003D1E45
+    3 0x0005C      ue    0x00 0x000000006B30DF80 0x00001E8F4200   0x14    0x01 0x0000003D1E85
+All four decoded EEPROM records match, including checksum.
+PASS ./MI50-stereo-retest/runs/20261228T151345.874876Z
+Results: ./MI50-stereo-retest/runs/20261228T151345.874876Z/comparison.md
+Completed the bounded stereo suite. This does not certify long-term stability.

@@ -1,0 +1,32 @@
+Action start, UTC 2026-12-28T16:26:04Z, terminal /dev/tty3
+iGPU card2 card2-DP-7 card2-HDMI-A-1 | MI50 card1 no connected display
+Console ready. Checking MI50 protection, including 60 seconds at idle.
+Requesting sudo sha256sum -- /boot/grub/custom.cfg
+Requesting sudo stat -c %u:%g:%f -- /boot/mi50-lab146
+Requesting sudo stat -c %u:%g:%f -- /boot/mi50-lab146/trial.img
+Requesting sudo sha256sum -- /boot/mi50-lab146/trial.img
+Stock 146 files, GRUB entry and default verified.
+2026-12-28T16:26:11Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+2026-12-28T16:26:12Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+Requesting: sudo /usr/bin/sha256sum /boot/mi50-lab146/trial.img
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/name
+Requesting: sudo /usr/bin/cat /sys/kernel/debug/dri/1/ras/ras_eeprom_table
+Signature    Version  FirstOffs       Size   Checksum
+0x414D4452 0x00010000 0x00000014 0x00000074 0x0000009C
+Index  Offset ErrType Bank/CU          TimeStamp      Offs/Addr MemChl MCUMCID    RetiredPage
+    0 0x00014      ue    0x00 0x000000006B308967 0x00001E8F0200   0x14    0x01 0x0000003D1E05
+    1 0x0002C      ue    0x00 0x000000006B308982 0x00001E851240   0x14    0x01 0x0000003D0A25
+    2 0x00044      ue    0x00 0x000000006B30BA2D 0x00001E8F2200   0x14    0x01 0x0000003D1E45
+    3 0x0005C      ue    0x00 0x000000006B30DF80 0x00001E8F4200   0x14    0x01 0x0000003D1E85
+All four decoded EEPROM records match, including checksum.
+Checking 60 seconds at idle. No GPU work will be submitted.
+2026-12-28T16:26:13Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+2026-12-28T16:27:13Z 9E7D2B974309C4B54B500FA 190 W auto, ECC counts zero, reserved: {'0x003d1e05': 'R', '0x003d0a25': 'R', '0x003d1e45': 'R', '0x003d1e85': 'R'}
+PASS: reservations and exclusion confirmed at idle only. No stability or boost claim.
+Requesting sudo cat /sys/kernel/debug/dri/1/name
+Requesting sudo cat /sys/kernel/debug/dri/1/amdgpu_vram_mm
+Live allocator confirms the 64 MiB reservation.
+Protected boot confirmed. No workload launched.
+iGPU card2 card2-DP-7 card2-HDMI-A-1 | MI50 card1 no connected display
+Starting the normal graphical target for this boot only.
+GDM started. Log in to GNOME, then run ./gnome check in this folder.

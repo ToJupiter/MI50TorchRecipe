@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-28T15:31:47+00:00",
+  "kernel": "6.8.0-146-generic",
+  "same_boot_as_pass": false,
+  "driver_srcversion": "49C10FFF38C2D15B6F1755E",
+  "quarantine_parameter_present": false,
+  "range_commit_count": 0,
+  "four_stored_records_notice": true,
+  "bad_page_list_entries": 0,
+  "power_cap_W": 190.0,
+  "performance_level": "auto"
+}

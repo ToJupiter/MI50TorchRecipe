@@ -12,3 +12,11 @@ wheels/
 # Local GPU VBIOS dumps (not redistributed)
 gpu-boost/roms/*.rom
 benchmarks/prompts.md
+
+# Private trial artifacts, model inputs, local journals and session recordings
+/benchmarks/work/
+**/MI50-stereo-retest/runs/
+**/MI50-stereo-retest/guard_run.log
+**/MI50-gnome/*.log
+**/MI50-MOP/*.img
+**/MI50-MOP/*.ko*

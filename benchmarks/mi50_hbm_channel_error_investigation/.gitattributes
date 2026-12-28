@@ -1,0 +1,3 @@
+# Unified diff prefixes and cpio input checksums require byte-exact copies.
+*.patch -text -whitespace
+MI50-stereo-retest/recorded/telemetry.csv -text whitespace=cr-at-eol

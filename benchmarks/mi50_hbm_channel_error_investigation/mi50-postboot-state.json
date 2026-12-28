@@ -1,0 +1,49 @@
+{
+  "scope": "Conservative lab checks for this board and these two patches only. No health certification.",
+  "boot_evidence": [
+    "2026-12-27T14:23:13.220043+00:00 kernel: amdgpu 0000:03:00.0: amdgpu: MEM ECC is active.",
+    "2026-12-27T14:23:13.220298+00:00 kernel: amdgpu 0000:03:00.0: amdgpu: RAS INFO: ras initialized successfully, hardware ability[105] ras_mask[105]",
+    "2026-12-27T14:23:13.222485+00:00 kernel: amdgpu 0000:03:00.0: amdgpu: RAS records:4 exceeds 90% of threshold:0"
+  ],
+  "active": {
+    "driver_source_id": "49C10FFF38C2D15B6F1755E",
+    "power_cap_w": 190.0,
+    "dpm": "auto",
+    "powerplay_match": true,
+    "pages": {},
+    "missing_baseline_pages": [
+      "0x003d0a25",
+      "0x003d1e05",
+      "0x003d1e45",
+      "0x003d1e85"
+    ],
+    "additional_pages": [],
+    "unreserved_pages": []
+  },
+  "telemetry": {
+    "time_utc": "2026-12-27T15:15:08Z",
+    "ce": 0,
+    "ue": 0,
+    "de": 0,
+    "reserved_pages": 0,
+    "pending_pages": 0,
+    "failed_pages": 0,
+    "gpu_busy_percent": 0,
+    "power_w": 18.0,
+    "power_cap_w": 190.0,
+    "junction_c": 34.0,
+    "memory_c": 34.0,
+    "performance_level": "auto",
+    "event_counts": {
+      "Fatal Error": 0,
+      "Poison Creation": 0,
+      "Poison Consumption": 0
+    }
+  },
+  "blockers": [
+    "Expected four reserved pages with none pending or failed",
+    "Missing or changed baseline PFNs",
+    "This lab build with both changes is not loaded",
+    "No confirmed 64 MiB exclusion on this boot"
+  ]
+}

@@ -1,8 +1,12 @@
-# MI50 investigation and current conclusion
+# MI50 memory investigation
+
+**Update — 28 December 2026.** [Protected GNOME login and stereo validation passed on separate boots](RECOVERY.md). Keep the MI50 idle on the stock driver. The following text records the earlier investigation.
+
+## Historical findings
 
 This directory records the investigation of one 16 GiB MI50 running a Radeon Pro VII VBIOS and ROCm 7.0.2. Its results describe that particular card and stack. The older performance measurements are useful for capacity planning, but the later ECC evidence takes precedence when assessing reliability.
 
-**Current conclusion:** Four uncorrectable memory errors were recorded on UMC 1, logical channel 20, across four distinct pages. All four pages were reserved in the last observation, but the underlying cause remains unknown. Do not treat this card as qualified for scientific work until it is diagnosed and independently validated. The 190 W limit remains unchanged. An offline driver patch addressing possible restoration of retired pages has not been installed and cannot repair the underlying memory-path fault.
+**Initial assessment.** Four uncorrectable memory errors were recorded on UMC 1, logical channel 20, across four distinct pages. All four pages were reserved in the last observation, but the underlying cause remains unknown. Do not treat this card as qualified for scientific work until it is diagnosed and independently validated. The 190 W limit remains unchanged. An offline driver patch addressing possible restoration of retired pages has not been installed and cannot repair the underlying memory-path fault.
 
 The latest selective-offload attempt stopped after approximately 10 seconds when the process segfaulted during the first offload. The observed ECC counts and reserved pages did not change; no complete inference or one-hour stability result was obtained. The original convolution was associated with an error phase, but has not been established as its cause. An iGPU-only custom-kernel check matched one CPU reference, but that is not evidence of an end-to-end fix.
 

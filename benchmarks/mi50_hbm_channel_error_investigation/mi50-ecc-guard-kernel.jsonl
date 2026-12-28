@@ -1,0 +1,6 @@
+{"realtime_usec": "1798365056900813", "message": "amdgpu 0000:03:00.0: amdgpu: sq_intr: error, se 2, data 0x0, sh 0, priv 0, wave_id 1, simd_id 1, cu_id 6, err_type 0"}
+{"realtime_usec": "1798365056901144", "message": "amdgpu 0000:03:00.0: amdgpu: Send SIGBUS to process python(pasid:redacted)"}
+{"realtime_usec": "1798365056901334", "message": "amdgpu 0000:03:00.0: {4}poison is consumed by client 12, kick off gpu reset flow"}
+{"realtime_usec": "1798365056955796", "message": "amdgpu 0000:03:00.0: amdgpu: sq_intr: error, se 2, data 0x0, sh 0, priv 0, wave_id 3, simd_id 3, cu_id 7, err_type 0"}
+{"realtime_usec": "1798365056956053", "message": "amdgpu 0000:03:00.0: amdgpu: sq_intr: error, se 3, data 0x0, sh 0, priv 0, wave_id 1, simd_id 2, cu_id 6, err_type 0"}
+{"realtime_usec": "1798365056956233", "message": "amdgpu 0000:03:00.0: amdgpu: GPU reset begin!"}

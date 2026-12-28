@@ -1,0 +1,76 @@
+--- a/amd/amdgpu/gmc_v9_0.c
++++ b/amd/amdgpu/gmc_v9_0.c
+@@ -1853,6 +1853,59 @@
+ 	}
+ }
+ 
++/*
++ * Experimental lab containment only. Empty by default. Exclude a single
++ * 64 MiB VRAM-relative interval on one explicitly named Vega20 board.
++ * This does not disable a channel or modify the RAS EEPROM. Use alongside
++ * the v1 PFN restore fix. Review placement, teardown and firmware ownership
++ * on a recovery-equipped test host before any hardware trial.
++ */
++static char mi50_quarantine_bdf[16];
++module_param_string(mi50_quarantine_bdf, mi50_quarantine_bdf,
++		    sizeof(mi50_quarantine_bdf), 0444);
++MODULE_PARM_DESC(mi50_quarantine_bdf, "Experimental Vega20 test board PCI BDF (default off)");
++
++static int mi50_quarantine_range(struct amdgpu_device *adev)
++{
++	struct amdgpu_vram_mgr *mgr = &adev->mman.vram_mgr;
++	const u64 start = 15616ULL << 20;
++	const u64 size = 64ULL << 20;
++	const struct pci_dev *pdev = adev->pdev;
++	u64 before;
++	int ret;
++
++	if (!mi50_quarantine_bdf[0] ||
++	    strcmp(mi50_quarantine_bdf, pci_name(pdev)) ||
++	    adev->asic_type != CHIP_VEGA20 || amdgpu_sriov_vf(adev) ||
++	    pdev->vendor != 0x1002 || pdev->device != 0x66a1 ||
++	    pdev->subsystem_vendor != 0x1002 || pdev->subsystem_device != 0x081e)
++		return 0;
++
++	if (PAGE_SIZE != 4096 || adev->gmc.vram_width != 4096 ||
++	    adev->gmc.vram_type != AMDGPU_VRAM_TYPE_HBM ||
++	    mgr->mm.size != (16368ULL << 20) ||
++	    adev->gmc.real_vram_size != mgr->mm.size ||
++	    adev->gmc.visible_vram_size > start ||
++	    start + size > mgr->mm.size)
++		return -EINVAL;
++
++	/* During single-threaded probe, after BO init and before GART setup.
++	 * reserve_range can return zero with the whole request still pending.
++	 */
++	before = mgr->mm.avail;
++	ret = amdgpu_vram_mgr_reserve_range(mgr, start, size);
++	if (ret)
++		return ret;
++	if (amdgpu_vram_mgr_query_page_status(mgr, start) ||
++	    amdgpu_vram_mgr_query_page_status(mgr, start + size - PAGE_SIZE) ||
++	    before < size || mgr->mm.avail != before - size)
++		return -EBUSY;
++
++	dev_info(adev->dev, "Experimental MI50 VRAM exclusion committed [0x%llx,0x%llx)\n",
++		 start, start + size);
++	return 0;
++}
++
+ static int gmc_v9_0_sw_init(struct amdgpu_ip_block *ip_block)
+ {
+ 	int r, vram_width = 0, vram_type = 0, vram_vendor = 0, dma_addr_bits;
+@@ -2026,6 +2079,13 @@
+ 	if (r)
+ 		return r;
+ 
++	r = mi50_quarantine_range(adev);
++	if (r) {
++		dev_err(adev->dev, "MI50 VRAM exclusion failed (%d), aborting probe\n", r);
++		amdgpu_bo_fini(adev);
++		return r;
++	}
++
+ 	r = gmc_v9_0_gart_init(adev);
+ 	if (r)
+ 		return r;

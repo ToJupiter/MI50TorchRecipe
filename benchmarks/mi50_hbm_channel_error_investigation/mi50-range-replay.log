@@ -1,0 +1,10 @@
+32 MiB early default: 4/4 covered, 8192 pages excluded, 8168 unique 2 MiB blocks, zero overlap
+32 MiB early top-down: 4/4 covered, 8192 pages excluded, 8168 unique 2 MiB blocks, zero overlap
+64 MiB early default: 4/4 covered, 16384 pages excluded, 8152 unique 2 MiB blocks, zero overlap
+64 MiB early top-down: 4/4 covered, 16384 pages excluded, 8152 unique 2 MiB blocks, zero overlap
+Occupied page control: range pending, candidate returned -EBUSY. Probe would abort.
+Separately exercise the underlying manager retry after freeing the busy page.
+64 MiB after-free default: 4/4 covered, 16384 pages excluded, 8152 unique 2 MiB blocks, zero overlap
+64 MiB after-free top-down: 4/4 covered, 16384 pages excluded, 8152 unique 2 MiB blocks, zero overlap
+Controls passed: off, other BDF, VF, other subsystem, wrong size. No duplicate charges for four PFNs.
+PASS. CPU allocator metadata only. No GPU work or driver changes.
